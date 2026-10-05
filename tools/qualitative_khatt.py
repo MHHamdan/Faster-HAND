@@ -365,7 +365,7 @@ def render(examples, font, out_pdf, png_path=None, page_w_cm=18.5, labels=("a", 
         used = draw_text_panel(ax, font, ex["gt_logical"], ex["gt_ops"], [], size,
                                xt + txt_w, ytxt, txt_w, is_pred=False)
         hy2 = ytxt - used - 2
-        ax.text(xt, hy2, "HAND prediction   CER {:.1f}%  ({:.1f}% in reading order)   WER {:.1f}%".format(
+        ax.text(xt, hy2, "Faster-HAND prediction   CER {:.1f}%  ({:.1f}% in reading order)   WER {:.1f}%".format(
             100 * ex["cer"], 100 * ex["cer_logical"], 100 * ex["wer"]),
             fontsize=6.5, family=SANS, ha="left", va="baseline")
         draw_text_panel(ax, font, ex["pred_logical"], ex["pred_ops"], ex["dels"], size,

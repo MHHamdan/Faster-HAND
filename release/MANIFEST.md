@@ -24,7 +24,7 @@ sed -nE 's/^\| `([^`]+)` \| `([0-9a-f]{64})`.*/\2  \1/p' release/MANIFEST.md > /
 sha256sum -c /tmp/hand.sha256
 ```
 
-**323 files, 15,697,569 bytes.** Generated 2026-10-03. Regenerate with this script after any change to the tree.
+**323 files, 15,743,891 bytes.** Generated 2026-10-05. Regenerate with this script after any change to the tree.
 
 
 ## Root — project metadata, environment, licence
@@ -32,42 +32,42 @@ sha256sum -c /tmp/hand.sha256
 | File | SHA-256 | Bytes |
 |---|---|---:|
 | `.gitignore` | `88798a5ad20ebcf40b719505682fa3077ca889ca6f0469a592891fbd20aa1546` | 4,921 |
-| `CITATION.cff` | `dd9559de67309f8ea9ef51701d3f561fff9a2109ea88f207dd45a156104efc32` | 3,186 |
+| `CITATION.cff` | `ae36c83af9b8c75c516c6f2d6d7ad8fea9ad79f7ea30287ea4789578462cd448` | 1,718 |
 | `LICENSE` | `04a0056cb7d15f3c3824ac1901f1c678d2e98b02721ab80f2d7dd4e93de20702` | 1,072 |
-| `README.md` | `5bce26083960cfcdb214b5ab194b303c68cc4c12392dd5a470138ef8cb911824` | 19,735 |
+| `README.md` | `8b8cd287ab3452b7de05db77bf5a067280cd684d9b5a71888bb1bfa4064471c1` | 19,264 |
 | `dataset_audit.json` | `2581dc1b6ce607973071edfc554ba1b359be8e27e9c49619fe2a20d877ecbf7d` | 49,093 |
 | `environment.yml` | `3ad9240a921c022c70d124320a772c8475a15c1772411a72e61cb168186c3017` | 1,328 |
 | `requirements-pinned.txt` | `d774212321e05c61fe3b049056b982424aad60bd2e050725140bd98ce2615262` | 1,370 |
 | `requirements.txt` | `960687ab6e1bcc124b35397005ba7ff734e50e6f5583c5c492c34dbf67bb51b6` | 1,172 |
-| `setup.py` | `4d618475dee5d54253a31df67fd507dae5e2565281c336f160bb5fe51de87c29` | 1,524 |
+| `setup.py` | `fe7828d800c03fc486dca35893434443a34aa094038c9805950abe21fbd05074` | 1,511 |
 
 ## Documentation
 
 | File | SHA-256 | Bytes |
 |---|---|---:|
-| `docs/REPRODUCIBILITY_ARTIFACTS.md` | `a1b84c748ec6f95ad0e676dd63428f55961fe12b38ce42174ef12846b4d29b1e` | 20,416 |
-| `docs/ablations.md` | `5c6ce1e3131ff30248955c67c8264a115b0cbfb4aedbd04624e676189b89756a` | 13,372 |
+| `docs/REPRODUCIBILITY_ARTIFACTS.md` | `97f92b31db106e73a76db38741578fad2e399ff5a952114ed1fdb3dc4b36bd15` | 20,434 |
+| `docs/ablations.md` | `ce0fd65c09e2b016a18f2b075c135acb940851279f73f227ba32876c54f7fda9` | 13,378 |
 | `docs/assets/decoding_test_11.png` | `aa37d283e10676ffa1478685a90e74582f12b7a1430f77739dac416a9879ccc3` | 429,165 |
 | `docs/assets/decoding_test_11_speculative.png` | `5059ef4c7d14de17a92c40dd25af1cbb86c1a2670846aca7a4d46dc41a391045` | 66,882 |
 | `docs/assets/hand_architecture.png` | `7aa5a2f0aa8a94d1f86e0239f72c44e8770f64c022e27d226cf6681170a907aa` | 206,151 |
 | `docs/assets/hand_architecture.tex` | `4e8cdcc127e1ea22bcfda74e1f977d20f044359e33352971b47b71196cd771f2` | 13,367 |
 | `docs/assets/hand_decoding_test_11.gif` | `f80805110149f837394fb79c6c6ed0b8272e1479e27968b81d0805918fb2c84e` | 1,147,175 |
-| `docs/assets/qualitative_double_page.png` | `23f479eafb2d53b78b61d27fb1306f1e8ee2685e7032371f38ab822d8cdf66c2` | 980,676 |
-| `docs/assets/qualitative_triple_page.png` | `13485c499763bba75cd185d61c484a7563022fe7403d8709410d763848200ecd` | 802,507 |
-| `docs/changelog.md` | `7b7575d814622f509d8678b5b4d962607a87a01ab4bb92cde4600a147799b29c` | 2,730 |
+| `docs/assets/qualitative_double_page.png` | `7c572055d477d28aa43a6c8b4ffdc8246f206587376e44a8b89008d9c6595eb3` | 980,598 |
+| `docs/assets/qualitative_triple_page.png` | `1196fe80a23ac94e40a783f0c1bd0479a78c393a3e1ebb7537f48d4aca261e83` | 802,498 |
+| `docs/changelog.md` | `b5d72fae0da28ef93342f75dbb3bc07dc67405c293b19fbf1bafc344d11b15b8` | 2,733 |
 | `docs/gallery/README.md` | `36f150ba4599152a61380e1ec334cbaa3e6110275238613481ae9e150cfa1833` | 4,664 |
-| `docs/gallery/cross_script_comparison.pdf` | `9f005c98e1dd0e62d61c989f7d5429042ec3c8967324023454a7c24395cf8e99` | 341,608 |
-| `docs/gallery/iam_representative.pdf` | `b2e4485dec9ba998e456ffa333aef0fde9d6e5b07bc00b1ab9d214b88f1a3f87` | 55,102 |
-| `docs/gallery/khatt_representative.pdf` | `e76e1b34eb61b3002cacbfc26d9ded85e0c7513636c1518a02a73f36d808b0ea` | 69,741 |
+| `docs/gallery/cross_script_comparison.pdf` | `7c3651e8eb164192704f985469cae210562f4f02ae22b281b7e1a650ecade3e3` | 355,229 |
+| `docs/gallery/iam_representative.pdf` | `7fc214b25a4601d8b6c17522b209b2d7750baeffb75b075a59c6ea6b95169c1e` | 55,250 |
+| `docs/gallery/khatt_representative.pdf` | `92c87b22eeb8cc22b01ea68892d1df5b331b3914e1e2cee72b06a7117e1ab997` | 69,895 |
 | `docs/gallery/read2016_double_page_zeroshot_vs_adapted_test_test_23.pdf` | `b8784f51072ac0d53be959cda1ccf7363af2a1986fb0f3f02b4ecfc0a2534b2e` | 403,253 |
-| `docs/gallery/read2016_page_test_test_13.pdf` | `31a6ff747253191f4fd2cffa4017d3dcceb4f0b6348482f8780e3be8adbac4d9` | 211,286 |
-| `docs/gallery/read2016_page_test_test_25.pdf` | `92eb5d3a68c306cb2e54df4c4e8d4229921b28377638abc67d77ec901bc9bdba` | 200,137 |
-| `docs/gallery/read2016_page_test_test_35.pdf` | `28c7e7bc64142a23a0ebc0bbf1525acd4fe2e542a9b17b825c8b03e699e74dbe` | 230,974 |
-| `docs/gallery/read2016_triple_page_zeroshot_test_test_0.pdf` | `751d1686e73f327299000f3357fecf4d662947312f954e38da4acbf56deb2e5a` | 568,380 |
+| `docs/gallery/read2016_page_test_test_13.pdf` | `15dd5d6fcf7170a02ed95196351f0ae72a21f3e150d78b1e1cffdd9356ac1653` | 224,382 |
+| `docs/gallery/read2016_page_test_test_25.pdf` | `0394fdf0d4c2690bc71cc7925e1e1f37917775454caa58b3614fd39cd96fce0f` | 210,957 |
+| `docs/gallery/read2016_page_test_test_35.pdf` | `0cee2f52f2aa706197c921fa79f78bd03e8750e5902ec2afa7688093c363287c` | 240,975 |
+| `docs/gallery/read2016_triple_page_zeroshot_test_test_0.pdf` | `920e54cead7358bb8749818acb765a6033e1d5af57c352a3d343a1c6f078bb87` | 568,740 |
 | `docs/gallery/speculative_decoding.gif` | `df27651c4f9fd92ba8198e2e562025ff968cbade2c4b4618d9149e0bf1cc0ec7` | 401,474 |
 | `docs/gallery/triple_page_decoding.gif` | `abb7efa4f12ee90f8fd26985335b67cb8b49ce71eafa0b6b11e97f3a88a9716c` | 338,256 |
-| `docs/model_card.md` | `3b1b78327651c4ddaf80b19dbdc084f018ef388185de911774c0f0a86734f5a4` | 9,593 |
-| `docs/reproducibility.md` | `665d60b63f1a8d8104a1bde19c98ba5729eebfc9ed49ab6d2055851cab2e5bb5` | 41,889 |
+| `docs/model_card.md` | `cf1b8723703b27f90b9fca64a18731e1ca4a743fb8834991ce478ac86b661dbe` | 9,586 |
+| `docs/reproducibility.md` | `bcbb6c938f8c3b2be118d9f9fdc5e5c1927fdac155430651b68ba9265859045e` | 41,907 |
 
 ## Library — hand/
 
@@ -150,9 +150,9 @@ sha256sum -c /tmp/hand.sha256
 
 | File | SHA-256 | Bytes |
 |---|---|---:|
-| `demo/HAND_Decoding_demo.ipynb` | `0141b1bab1923d4e64c1c71dd72fcf70331386af5201243a7d5eaae5a9071330` | 3,856 |
-| `demo/README.md` | `e81216f2d93d59a40278a5d59cbb844598a130a156cb881a6b93db551e184ff3` | 2,985 |
-| `demo/app.py` | `94e001369bc6398e1174809e584bd4b1cd50132966befb9e13ee45422446eea0` | 7,656 |
+| `demo/FasterHAND_demo.ipynb` | `9d1504a67ada3f923ab45e6e83b362bc2fcc171147ade37936320147a2b0c80f` | 3,948 |
+| `demo/README.md` | `1e6afe2e1301870ed0da956173f64ea218a32e93098dc1b20b8d25afea7868ad` | 2,969 |
+| `demo/app.py` | `92ec3f0358a3b7a99bb22aadb0de8d20e727cd0dbf866cbea305549dd20ff3eb` | 7,697 |
 | `demo/examples/read2016_double_page_test_23.jpg` | `33ab30c36ed22c511ebc58e72e4146b674a75e5e55b5bb6842b7fa66f41dde09` | 565,887 |
 | `demo/examples/read2016_page_test_11.jpg` | `ac0779fa446a05c3f565a2e7ab8005fc698f2b9ff601496d3e877874c8d6e80f` | 305,999 |
 | `demo/examples/read2016_triple_page_test_5.jpg` | `b5bb0bd30129aae285467d64cac64cad9af7e15c30b2ffcc66edcd28fd500eb1` | 861,161 |
@@ -177,10 +177,10 @@ sha256sum -c /tmp/hand.sha256
 | `tools/make_tables.py` | `f904338b83e132a2215c043293d353359951d77adee5f8afb2f8ca5104ee6ad3` | 21,891 |
 | `tools/multipage_eval.py` | `79907aecbf500b0e1ef0ef14799f02f557b3b862a6613b1d58fa8a06ab52e58e` | 25,075 |
 | `tools/multipage_summary.py` | `79f6cfb01a0a26d0c8d19251e25cffce3256665bc08981987b0175190a85ceda` | 11,876 |
-| `tools/qualitative_figures.py` | `ddc84e43aa5ad4e092cdd0b5fea714aa6fdf835e82ee34f2e46cb7c541d0fa4f` | 32,380 |
-| `tools/qualitative_iam_khatt.py` | `fb239f7c421db9c9dbba2146cede6c53d4917b9677df1ac0bc2513fe271299e5` | 13,815 |
-| `tools/qualitative_khatt.py` | `ef64a64698a0076f3e419520c5a919853dcc63b6f18b0260a88ce1a20eab355d` | 24,113 |
-| `tools/qualitative_multipage.py` | `46bc16f709a56500dfb30285853cae80ae7b47e9a86be965e78a41eee83d0d0b` | 17,315 |
+| `tools/qualitative_figures.py` | `3fbb78e0ab5fd9ed84421cd24b49d14e91a3b83aa3719814e0956d671ce12874` | 32,387 |
+| `tools/qualitative_iam_khatt.py` | `80df759803c06d076963baa9ca6485836f5b33709fd8edfa5c148c48a1c28d34` | 13,822 |
+| `tools/qualitative_khatt.py` | `ba669766eec7eb0802c8f62d586d6fd57cf88cd3881c15cfd99a4d38986a749c` | 24,120 |
+| `tools/qualitative_multipage.py` | `235ff2be8d6b6aeea7a380cedb7e0d2432ce01c73a16133a83e03fde7eab3290` | 17,313 |
 | `tools/recompute_layout_metrics.py` | `a2aa7803ebe55a030ef278fc50b340d7b75b4ec6aa2b0500b32be911f7550ecf` | 9,864 |
 | `tools/reproduce_baseline.py` | `db6af53db7915eeffbebc2c550820101a1e0c4d0c3239527855d250f9238e65e` | 10,396 |
 | `tools/seed_variance_analysis.py` | `ca2fc903eaf1e67a75e7d19b5c8056f0460f5ad212eb9152abb7e29300acba10` | 11,279 |
@@ -203,7 +203,7 @@ sha256sum -c /tmp/hand.sha256
 
 | File | SHA-256 | Bytes |
 |---|---|---:|
-| `configs/README.md` | `1277153781a28b7766a347b1e0bca860b9caf6ac542f80d4bdddb90f39e6093c` | 1,491 |
+| `configs/README.md` | `25737df101c54e0fe8102366dd88a9ae691bdbfa88d2b2abd72109e7090231a8` | 1,497 |
 | `configs/datasets_registry.yaml` | `a4e496d05ed98f8e0415f0b2d2bf4b29df97e6906acd8cdbb023d1352b86d8ac` | 9,117 |
 
 ## Release payload — licences, notices, inference contract, model configuration
@@ -218,7 +218,7 @@ sha256sum -c /tmp/hand.sha256
 | `release/hand-read2016-page/preprocessor_config.json` | `cb9153533612ae17492474171e160e26e5ef455600d8d85ac959980730150d01` | 764 |
 | `release/hand-read2016-page/spec_heads_m5.json` | `691ccac0c761740c4c74507087957fc0211178ce4778887f6c2b79de6c78ae70` | 355 |
 | `release/hand_release/__init__.py` | `7e4768d9280b68a0768adb95ca7aa52dbff488a2224d7eadfb2815b856f9b447` | 449 |
-| `release/hand_release/hub.py` | `ed569a4df442501df4a92acb5bf7f2e5816577511711102328f00ea2c02066b6` | 5,909 |
+| `release/hand_release/hub.py` | `a3f36ecca5f1eb78cc5bcda9077f1bb5418653ac53f36a3e01cb27fc29ff9147` | 5,890 |
 | `release/hand_release/inference.py` | `d324eb618943d525e4c6da80e50ad8a7da2b83ca310a1d05853af0f4bcc0cd17` | 28,377 |
 | `release/licenses/LICENSE-CeCILL-C.md` | `405e0890e5997f766bfe0adcfad381077749b6c615d41dc4effb0baf271ada9f` | 21,958 |
 | `release/licenses/LICENSE-MIT.txt` | `c1eff5cff0bd189a8f69dc0e262dcb7cf2b8b1bd639dfa14fe52162d995a707f` | 1,075 |

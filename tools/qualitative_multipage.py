@@ -121,7 +121,7 @@ def draw_empty_panel(ax, fs, title, text):
 
 # --------------------------------------------------------------------------- composite
 def composite(img, sample, gt_raw, pred_raw, out_base, fs=6.2, width_in=18.5 / 2.54,
-              decoded_pages=None, max_height_in=MAX_HEIGHT_IN, pred_title="HAND prediction",
+              decoded_pages=None, max_height_in=MAX_HEIGHT_IN, pred_title="Faster-HAND prediction",
               empty_text=None):
     """Full-width image on top, (GT | prediction) pairs per page below, two pairs per row."""
     order = Q.reading_order(sample)
@@ -185,7 +185,7 @@ def composite(img, sample, gt_raw, pred_raw, out_base, fs=6.2, width_in=18.5 / 2
             gl, pl = panels[k]
             for h_, (lines, title) in enumerate([
                     (gl, "(b%d) ground truth, page %d" % (k + 1, k + 1)),
-                    (pl, "(c%d) %s, page %d" % (k + 1, pred_title, k + 1))]):
+                    (pl, "(c%d) %s" % (k + 1, pred_title))]):
                 x = ((2 * c_ + h_) * (text_w + gap)) / width_in
                 ax = fig.add_axes([x, y, text_w / width_in, row_h[r_] / fig_h])
                 if lines is None:
@@ -277,7 +277,7 @@ def main():
     ap.add_argument("--font-size", type=float, default=6.2)
     ap.add_argument("--width-cm", type=float, default=18.5)
     ap.add_argument("--max-height-in", type=float, default=MAX_HEIGHT_IN)
-    ap.add_argument("--pred-title", default="HAND prediction")
+    ap.add_argument("--pred-title", default="Faster-HAND prediction")
     a = ap.parse_args()
 
     res_path = a.results if os.path.isabs(a.results) else os.path.join(REPO, a.results)

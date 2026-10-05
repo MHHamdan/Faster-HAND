@@ -162,7 +162,7 @@ def composite(examples, out_base, fs=6.0, width_in=7.28, img_w_in=2.25, gap=0.10
         fig.text(0.0, ys, "%s: CER %.1f%% (%d edits / %d characters)" % (
             r["name"], 100 * r["cer"], r["edits"], r["nchars"]), fontsize=title_fs - 1.2,
             ha="left", va="center", color="#444444", family="DejaVu Sans")
-        for h_, col in enumerate(["reference", "HAND prediction"]):
+        for h_, col in enumerate(["reference", "Faster-HAND prediction"]):
             fig.text((img_w_in + gap + h_ * (r["text_w"] + gap)) / width_in, yc, col,
                      fontsize=title_fs, fontweight="bold", ha="left", va="center",
                      family="DejaVu Sans")

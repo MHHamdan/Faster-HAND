@@ -525,7 +525,7 @@ def draw_legend(ax, fs=5.4, multipage=False):
 
 # --------------------------------------------------------------------------- composite
 def composite(img, sample, gt_raw, pred_raw, out_base, fs=6.2, width_in=7.28,
-              image_frac=0.38, pred_label="HAND prediction", note=None):
+              image_frac=0.38, pred_label="Faster-HAND prediction", note=None):
     """Build the three-panel figure and save PDF + PNG. Returns a dict of statistics.
 
     Single-page layout only; double- and triple-page composites are produced by

@@ -110,12 +110,12 @@ results. Commands and per-image results: [`experiments/multipage/`](experiments/
 
 <p align="center">
   <img src="docs/assets/qualitative_double_page.png" width="640"
-       alt="Double-page READ 2016 test image 23 read by the double-page adapted FasterHAND model. Top: both page scans with the reference line boxes colored by region class, the numbered reading-order path and the transition from the left page to the right page. Below: for each page, the reference token stream and the FasterHAND prediction side by side, with layout tokens rendered as tags and character errors in red." />
+       alt="Double-page READ 2016 test image 23 read by the double-page adapted FasterHAND model. Top: both page scans with the reference line boxes colored by region class, the numbered reading-order path and the transition from the left page to the right page. Below: for each page, the reference token stream and the Faster-HAND prediction side by side, with layout tokens rendered as tags and character errors in red." />
 </p>
 
 <p align="center">
   <img src="docs/assets/qualitative_triple_page.png" width="640"
-       alt="Triple-page READ 2016 test image 5 read by the triple-page adapted FasterHAND model. Top: the three concatenated page scans with the reference reading-order path and the two page transitions. Below: for each of the three pages, the reference token stream and the FasterHAND prediction, with character errors in red." />
+       alt="Triple-page READ 2016 test image 5 read by the triple-page adapted FasterHAND model. Top: the three concatenated page scans with the reference reading-order path and the two page transitions. Below: for each of the three pages, the reference token stream and the Faster-HAND prediction, with character errors in red." />
 </p>
 
 ## Cross-dataset evaluation
