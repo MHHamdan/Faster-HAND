@@ -24,7 +24,7 @@ sed -nE 's/^\| `([^`]+)` \| `([0-9a-f]{64})`.*/\2  \1/p' release/MANIFEST.md > /
 sha256sum -c /tmp/hand.sha256
 ```
 
-**323 files, 15,743,891 bytes.** Generated 2026-10-05. Regenerate with this script after any change to the tree.
+**323 files, 15,743,888 bytes.** Generated 2026-10-05. Regenerate with this script after any change to the tree.
 
 
 ## Root — project metadata, environment, licence
@@ -150,7 +150,7 @@ sha256sum -c /tmp/hand.sha256
 
 | File | SHA-256 | Bytes |
 |---|---|---:|
-| `demo/FasterHAND_demo.ipynb` | `9d1504a67ada3f923ab45e6e83b362bc2fcc171147ade37936320147a2b0c80f` | 3,948 |
+| `demo/FasterHAND_demo.ipynb` | `cd097746924a7ffb5957a0f52194415a18dd4d7ef247e721bd3431ca8bca53d6` | 3,945 |
 | `demo/README.md` | `1e6afe2e1301870ed0da956173f64ea218a32e93098dc1b20b8d25afea7868ad` | 2,969 |
 | `demo/app.py` | `92ec3f0358a3b7a99bb22aadb0de8d20e727cd0dbf866cbea305549dd20ff3eb` | 7,697 |
 | `demo/examples/read2016_double_page_test_23.jpg` | `33ab30c36ed22c511ebc58e72e4146b674a75e5e55b5bb6842b7fa66f41dde09` | 565,887 |
