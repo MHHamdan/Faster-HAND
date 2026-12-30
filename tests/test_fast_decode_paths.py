@@ -162,3 +162,26 @@ def test_shared_projections_are_one_object_and_the_model_still_runs():
                             torch.tensor([12], dtype=torch.int), (1, 64, 5, 6), start=0,
                             padding_value=98, num_pred=12)
     assert torch.isfinite(pred).all()
+
+
+def test_shared_projection_caches_visual_kv_once_and_decodes_identically():
+    """With one shared projection the cached K/V are one tensor pair for every layer, and the
+    output equals the one obtained with a private cache per layer (the former behaviour)."""
+    torch.manual_seed(0)
+    dec = _decoder(True, layers=4, dim=64)
+    atts = [l.att for l in dec.att_decoder.decoder_layers]
+    feats = torch.randn(30, 1, 64)
+    args = (feats, feats, torch.randint(0, 90, (1, 12)), [(5, 6)],
+            torch.tensor([12], dtype=torch.int), (1, 64, 5, 6))
+    with torch.no_grad():
+        dec.reset_mem_kv_cache()
+        _, pred_shared, _, _ = dec(*args, start=0, padding_value=98, num_pred=12, use_mem_cache=True)
+        assert len({id(a._mem_store["kv"]) for a in atts}) == 1, "visual K/V cached more than once"
+        shared_store = atts[0]._mem_store
+        for a in atts:
+            a._mem_store = {}
+        _, pred_private, _, _ = dec(*args, start=0, padding_value=98, num_pred=12, use_mem_cache=True)
+        assert len({id(a._mem_store["kv"]) for a in atts}) == 4
+        for a in atts:
+            a._mem_store = shared_store
+    assert torch.equal(pred_shared, pred_private)

@@ -142,10 +142,13 @@ class CustomMultiHeadAttention(Module):
         # the line-CTC init collapse to an input-independent decoder (Stage 1 arm A1;
         # see docs/ablations.md section 1.1).
         # init_weights() is kept as an unused method for parity with DAN's models_dan.py.
+        # Holder of the cached memory projections. Private to this module by default;
+        # GlobalAttDecoder points every layer at one holder when the projection is shared.
+        self._mem_store = {}
 
     def reset_mem_kv_cache(self):
         """Drop the cached memory projections. Call once per document."""
-        self._mem_kv = None
+        self._mem_store.clear()
 
     def forward(self, query, key, value, key_padding_mask=None, attn_mask=None, output_weights=True,
                 coverage_bias=None, use_mem_cache=False):
@@ -159,7 +162,7 @@ class CustomMultiHeadAttention(Module):
         # Default False, so the training path and the frozen evaluation baseline are
         # untouched; correctness is asserted by token-identical greedy decoding
         # (tools/efficiency_bench.py --equivalence).
-        cached = getattr(self, "_mem_kv", None) if use_mem_cache else None
+        cached = self._mem_store.get("kv") if use_mem_cache else None
         if cached is not None and cached[0].size(1) == source_len and cached[0].size(0) == b * self.num_heads:
             k, v = cached
             q = q * self.scale_factor
@@ -173,7 +176,7 @@ class CustomMultiHeadAttention(Module):
             k = torch.reshape(k, (source_len, b*self.num_heads, self.head_dim)).transpose(0, 1)
             v = torch.reshape(v, (source_len, b*self.num_heads, self.head_dim)).transpose(0, 1)
             if use_mem_cache:
-                self._mem_kv = (k, v)
+                self._mem_store["kv"] = (k, v)
 
         attn_output_weights = torch.bmm(q, k.transpose(1, 2))
 
@@ -318,15 +321,19 @@ class GlobalAttDecoder(Module):
         # for a basis each layer could share; the per-layer query and output projections are left
         # alone, so layers can still attend differently. At d = 256 and 8 layers this removes
         # 7 x 2 x (256*256 + 256) = 921,088 parameters, 13.1 % of a 7,033,700-parameter model,
-        # with no change to inference FLOPs or latency because those projections are cached.
+        # The layers also share one holder for the cached projections: with one projection of one
+        # tensor, K and V are identical in every layer, so they are computed and stored once per
+        # document instead of once per layer (visual cache 2 T_enc d instead of 2 L T_enc d).
         # Cross-layer K/V sharing is standard in recent language models; it has no HTR precedent,
         # which is why it is screened rather than assumed (track B gate; B2/B3 report first).
         if params.get("dec_share_memory_kv"):
             shared_k = Linear(params["enc_dim"], params["enc_dim"])
             shared_v = Linear(params["enc_dim"], params["enc_dim"])
+            shared_store = {}
             for layer in self.decoder_layers:
                 layer.att.in_proj_k = shared_k
                 layer.att.in_proj_v = shared_v
+                layer.att._mem_store = shared_store
 
         # Adaptive depth: when enabled, training samples a prefix of the decoder stack for
         # each batch, so the same shared weights must produce usable output at several

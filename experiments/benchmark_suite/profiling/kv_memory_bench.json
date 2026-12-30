@@ -1,0 +1,1907 @@
+{
+ "export_dir": "outputs/export_e4",
+ "parameters": 6112612,
+ "split": "test",
+ "amp": true,
+ "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "torch": "2.9.1+cu128",
+ "date_utc": "2026-12-30T02:31:05Z",
+ "levels": {
+  "page": {
+   "aggregate": {
+    "per_layer": {
+     "latency_s": 2.092282899394631,
+     "read_peak_MiB": 1132.966728515625,
+     "decode_peak_MiB": 654.726640625,
+     "decode_over_base_MiB": 80.16466796875,
+     "visual_cache_MiB": 64.10078125,
+     "T_enc": 8204.9,
+     "tokens": 478.58,
+     "read_peak_MiB_max": 1160.05810546875
+    },
+    "shared": {
+     "latency_s": 2.114258143119514,
+     "read_peak_MiB": 1132.966728515625,
+     "decode_peak_MiB": 592.87955078125,
+     "decode_over_base_MiB": 18.317578125,
+     "visual_cache_MiB": 8.01259765625,
+     "T_enc": 8204.9,
+     "tokens": 478.58,
+     "read_peak_MiB_max": 1160.05810546875
+    },
+    "identical": "50 of 50",
+    "latency_ratio_per_layer_over_shared": 0.9896061681037401
+   },
+   "per_sample": {
+    "per_layer": [
+     {
+      "name": "test_0.jpeg",
+      "latency_s": 1.8151049874722958,
+      "read_peak_MiB": 1118.3828125,
+      "decode_peak_MiB": 652.259765625,
+      "decode_over_base_MiB": 78.53515625,
+      "visual_cache_MiB": 62.734375,
+      "T_enc": 8030,
+      "tokens": 419
+     },
+     {
+      "name": "test_1.jpeg",
+      "latency_s": 1.7756663281470537,
+      "read_peak_MiB": 1158.38134765625,
+      "decode_peak_MiB": 658.92431640625,
+      "decode_over_base_MiB": 82.88818359375,
+      "visual_cache_MiB": 66.6015625,
+      "T_enc": 8525,
+      "tokens": 412
+     },
+     {
+      "name": "test_2.jpeg",
+      "latency_s": 2.4458052944391966,
+      "read_peak_MiB": 1118.3828125,
+      "decode_peak_MiB": 652.259765625,
+      "decode_over_base_MiB": 78.53515625,
+      "visual_cache_MiB": 62.734375,
+      "T_enc": 8030,
+      "tokens": 573
+     },
+     {
+      "name": "test_3.jpeg",
+      "latency_s": 1.8637860640883446,
+      "read_peak_MiB": 1158.38134765625,
+      "decode_peak_MiB": 658.92431640625,
+      "decode_over_base_MiB": 82.88818359375,
+      "visual_cache_MiB": 66.6015625,
+      "T_enc": 8525,
+      "tokens": 435
+     },
+     {
+      "name": "test_4.jpeg",
+      "latency_s": 2.468049516901374,
+      "read_peak_MiB": 1118.3828125,
+      "decode_peak_MiB": 652.259765625,
+      "decode_over_base_MiB": 78.53515625,
+      "visual_cache_MiB": 62.734375,
+      "T_enc": 8030,
+      "tokens": 576
+     },
+     {
+      "name": "test_5.jpeg",
+      "latency_s": 1.8268550969660282,
+      "read_peak_MiB": 1158.38134765625,
+      "decode_peak_MiB": 658.92431640625,
+      "decode_over_base_MiB": 82.88818359375,
+      "visual_cache_MiB": 66.6015625,
+      "T_enc": 8525,
+      "tokens": 428
+     },
+     {
+      "name": "test_6.jpeg",
+      "latency_s": 2.1931747142225504,
+      "read_peak_MiB": 1118.3828125,
+      "decode_peak_MiB": 652.259765625,
+      "decode_over_base_MiB": 78.53515625,
+      "visual_cache_MiB": 62.734375,
+      "T_enc": 8030,
+      "tokens": 517
+     },
+     {
+      "name": "test_7.jpeg",
+      "latency_s": 1.977784937247634,
+      "read_peak_MiB": 1158.38134765625,
+      "decode_peak_MiB": 658.92431640625,
+      "decode_over_base_MiB": 82.88818359375,
+      "visual_cache_MiB": 66.6015625,
+      "T_enc": 8525,
+      "tokens": 461
+     },
+     {
+      "name": "test_8.jpeg",
+      "latency_s": 2.0850461665540934,
+      "read_peak_MiB": 1118.3828125,
+      "decode_peak_MiB": 652.259765625,
+      "decode_over_base_MiB": 78.53515625,
+      "visual_cache_MiB": 62.734375,
+      "T_enc": 8030,
+      "tokens": 489
+     },
+     {
+      "name": "test_9.jpeg",
+      "latency_s": 1.8029500804841518,
+      "read_peak_MiB": 1158.38134765625,
+      "decode_peak_MiB": 658.92431640625,
+      "decode_over_base_MiB": 82.88818359375,
+      "visual_cache_MiB": 66.6015625,
+      "T_enc": 8525,
+      "tokens": 411
+     },
+     {
+      "name": "test_10.jpeg",
+      "latency_s": 2.271368879824877,
+      "read_peak_MiB": 1118.3828125,
+      "decode_peak_MiB": 652.259765625,
+      "decode_over_base_MiB": 78.53515625,
+      "visual_cache_MiB": 62.734375,
+      "T_enc": 8030,
+      "tokens": 535
+     },
+     {
+      "name": "test_11.jpeg",
+      "latency_s": 2.098894787952304,
+      "read_peak_MiB": 1158.38134765625,
+      "decode_peak_MiB": 658.92431640625,
+      "decode_over_base_MiB": 82.88818359375,
+      "visual_cache_MiB": 66.6015625,
+      "T_enc": 8525,
+      "tokens": 488
+     },
+     {
+      "name": "test_12.jpeg",
+      "latency_s": 2.1503017395734787,
+      "read_peak_MiB": 1118.3828125,
+      "decode_peak_MiB": 652.259765625,
+      "decode_over_base_MiB": 78.53515625,
+      "visual_cache_MiB": 62.734375,
+      "T_enc": 8030,
+      "tokens": 501
+     },
+     {
+      "name": "test_13.jpeg",
+      "latency_s": 1.971796926110983,
+      "read_peak_MiB": 1158.38134765625,
+      "decode_peak_MiB": 658.92431640625,
+      "decode_over_base_MiB": 82.88818359375,
+      "visual_cache_MiB": 66.6015625,
+      "T_enc": 8525,
+      "tokens": 466
+     },
+     {
+      "name": "test_14.jpeg",
+      "latency_s": 2.7079049181193113,
+      "read_peak_MiB": 1110.34912109375,
+      "decode_peak_MiB": 651.07861328125,
+      "decode_over_base_MiB": 77.83642578125,
+      "visual_cache_MiB": 61.875,
+      "T_enc": 7920,
+      "tokens": 516
+     },
+     {
+      "name": "test_15.jpeg",
+      "latency_s": 2.083036333322525,
+      "read_peak_MiB": 1158.38134765625,
+      "decode_peak_MiB": 658.92431640625,
+      "decode_over_base_MiB": 82.88818359375,
+      "visual_cache_MiB": 66.6015625,
+      "T_enc": 8525,
+      "tokens": 472
+     },
+     {
+      "name": "test_16.jpeg",
+      "latency_s": 2.1662445440888405,
+      "read_peak_MiB": 1110.34912109375,
+      "decode_peak_MiB": 651.07861328125,
+      "decode_over_base_MiB": 77.83642578125,
+      "visual_cache_MiB": 61.875,
+      "T_enc": 7920,
+      "tokens": 507
+     },
+     {
+      "name": "test_17.jpeg",
+      "latency_s": 2.032834082841873,
+      "read_peak_MiB": 1152.0244140625,
+      "decode_peak_MiB": 658.11962890625,
+      "decode_over_base_MiB": 82.40478515625,
+      "visual_cache_MiB": 66.171875,
+      "T_enc": 8470,
+      "tokens": 470
+     },
+     {
+      "name": "test_18.jpeg",
+      "latency_s": 2.396675080060959,
+      "read_peak_MiB": 1116.37353515625,
+      "decode_peak_MiB": 651.74951171875,
+      "decode_over_base_MiB": 78.18603515625,
+      "visual_cache_MiB": 62.3046875,
+      "T_enc": 7975,
+      "tokens": 458
+     },
+     {
+      "name": "test_19.jpeg",
+      "latency_s": 1.6222107205539942,
+      "read_peak_MiB": 1160.05810546875,
+      "decode_peak_MiB": 659.5693359375,
+      "decode_over_base_MiB": 83.3720703125,
+      "visual_cache_MiB": 67.03125,
+      "T_enc": 8580,
+      "tokens": 369
+     },
+     {
+      "name": "test_20.jpeg",
+      "latency_s": 2.770849881693721,
+      "read_peak_MiB": 1108.33984375,
+      "decode_peak_MiB": 650.568359375,
+      "decode_over_base_MiB": 77.4873046875,
+      "visual_cache_MiB": 61.4453125,
+      "T_enc": 7865,
+      "tokens": 547
+     },
+     {
+      "name": "test_21.jpeg",
+      "latency_s": 2.0557672027498484,
+      "read_peak_MiB": 1160.05810546875,
+      "decode_peak_MiB": 659.5693359375,
+      "decode_over_base_MiB": 83.3720703125,
+      "visual_cache_MiB": 67.03125,
+      "T_enc": 8580,
+      "tokens": 475
+     },
+     {
+      "name": "test_22.jpeg",
+      "latency_s": 2.328115066513419,
+      "read_peak_MiB": 1108.33984375,
+      "decode_peak_MiB": 650.568359375,
+      "decode_over_base_MiB": 77.4873046875,
+      "visual_cache_MiB": 61.4453125,
+      "T_enc": 7865,
+      "tokens": 543
+     },
+     {
+      "name": "test_23.jpeg",
+      "latency_s": 2.1587562523782253,
+      "read_peak_MiB": 1160.05810546875,
+      "decode_peak_MiB": 659.5693359375,
+      "decode_over_base_MiB": 83.3720703125,
+      "visual_cache_MiB": 67.03125,
+      "T_enc": 8580,
+      "tokens": 500
+     },
+     {
+      "name": "test_24.jpeg",
+      "latency_s": 2.097292944788933,
+      "read_peak_MiB": 1108.33984375,
+      "decode_peak_MiB": 650.568359375,
+      "decode_over_base_MiB": 77.4873046875,
+      "visual_cache_MiB": 61.4453125,
+      "T_enc": 7865,
+      "tokens": 491
+     },
+     {
+      "name": "test_25.jpeg",
+      "latency_s": 1.9873996041715145,
+      "read_peak_MiB": 1154.03173828125,
+      "decode_peak_MiB": 658.19970703125,
+      "decode_over_base_MiB": 82.40478515625,
+      "visual_cache_MiB": 66.171875,
+      "T_enc": 8470,
+      "tokens": 460
+     },
+     {
+      "name": "test_26.jpeg",
+      "latency_s": 2.123311210423708,
+      "read_peak_MiB": 1114.36572265625,
+      "decode_peak_MiB": 651.66943359375,
+      "decode_over_base_MiB": 78.18603515625,
+      "visual_cache_MiB": 62.3046875,
+      "T_enc": 7975,
+      "tokens": 489
+     },
+     {
+      "name": "test_27.jpeg",
+      "latency_s": 1.8302947375923395,
+      "read_peak_MiB": 1150.01513671875,
+      "decode_peak_MiB": 657.474609375,
+      "decode_over_base_MiB": 81.9208984375,
+      "visual_cache_MiB": 65.7421875,
+      "T_enc": 8415,
+      "tokens": 426
+     },
+     {
+      "name": "test_28.jpeg",
+      "latency_s": 2.2963651586323977,
+      "read_peak_MiB": 1118.3828125,
+      "decode_peak_MiB": 652.259765625,
+      "decode_over_base_MiB": 78.53515625,
+      "visual_cache_MiB": 62.734375,
+      "T_enc": 8030,
+      "tokens": 535
+     },
+     {
+      "name": "test_29.jpeg",
+      "latency_s": 1.9790392108261585,
+      "read_peak_MiB": 1150.01513671875,
+      "decode_peak_MiB": 657.474609375,
+      "decode_over_base_MiB": 81.9208984375,
+      "visual_cache_MiB": 65.7421875,
+      "T_enc": 8415,
+      "tokens": 465
+     },
+     {
+      "name": "test_30.jpeg",
+      "latency_s": 2.382647579535842,
+      "read_peak_MiB": 1118.3828125,
+      "decode_peak_MiB": 652.259765625,
+      "decode_over_base_MiB": 78.53515625,
+      "visual_cache_MiB": 62.734375,
+      "T_enc": 8030,
+      "tokens": 558
+     },
+     {
+      "name": "test_31.jpeg",
+      "latency_s": 1.9950192011892796,
+      "read_peak_MiB": 1150.01513671875,
+      "decode_peak_MiB": 657.474609375,
+      "decode_over_base_MiB": 81.9208984375,
+      "visual_cache_MiB": 65.7421875,
+      "T_enc": 8415,
+      "tokens": 463
+     },
+     {
+      "name": "test_32.jpeg",
+      "latency_s": 2.067251993343234,
+      "read_peak_MiB": 1106.33203125,
+      "decode_peak_MiB": 650.48828125,
+      "decode_over_base_MiB": 77.4873046875,
+      "visual_cache_MiB": 61.4453125,
+      "T_enc": 7865,
+      "tokens": 482
+     },
+     {
+      "name": "test_33.jpeg",
+      "latency_s": 2.092708406969905,
+      "read_peak_MiB": 1145.998046875,
+      "decode_peak_MiB": 656.75,
+      "decode_over_base_MiB": 81.4375,
+      "visual_cache_MiB": 65.3125,
+      "T_enc": 8360,
+      "tokens": 474
+     },
+     {
+      "name": "test_34.jpeg",
+      "latency_s": 2.1263652313500643,
+      "read_peak_MiB": 1110.34912109375,
+      "decode_peak_MiB": 651.07861328125,
+      "decode_over_base_MiB": 77.83642578125,
+      "visual_cache_MiB": 61.875,
+      "T_enc": 7920,
+      "tokens": 488
+     },
+     {
+      "name": "test_35.jpeg",
+      "latency_s": 2.168759049847722,
+      "read_peak_MiB": 1145.998046875,
+      "decode_peak_MiB": 656.75,
+      "decode_over_base_MiB": 81.4375,
+      "visual_cache_MiB": 65.3125,
+      "T_enc": 8360,
+      "tokens": 495
+     },
+     {
+      "name": "test_36.jpeg",
+      "latency_s": 2.2746892366558313,
+      "read_peak_MiB": 1110.34912109375,
+      "decode_peak_MiB": 651.07861328125,
+      "decode_over_base_MiB": 77.83642578125,
+      "visual_cache_MiB": 61.875,
+      "T_enc": 7920,
+      "tokens": 529
+     },
+     {
+      "name": "test_37.jpeg",
+      "latency_s": 2.094419252127409,
+      "read_peak_MiB": 1145.998046875,
+      "decode_peak_MiB": 656.75,
+      "decode_over_base_MiB": 81.4375,
+      "visual_cache_MiB": 65.3125,
+      "T_enc": 8360,
+      "tokens": 484
+     },
+     {
+      "name": "test_38.jpeg",
+      "latency_s": 2.268472781404853,
+      "read_peak_MiB": 1110.34912109375,
+      "decode_peak_MiB": 651.07861328125,
+      "decode_over_base_MiB": 77.83642578125,
+      "visual_cache_MiB": 61.875,
+      "T_enc": 7920,
+      "tokens": 526
+     },
+     {
+      "name": "test_39.jpeg",
+      "latency_s": 1.9910231344401836,
+      "read_peak_MiB": 1145.998046875,
+      "decode_peak_MiB": 656.75,
+      "decode_over_base_MiB": 81.4375,
+      "visual_cache_MiB": 65.3125,
+      "T_enc": 8360,
+      "tokens": 458
+     },
+     {
+      "name": "test_40.jpeg",
+      "latency_s": 1.9937921836972237,
+      "read_peak_MiB": 1110.34912109375,
+      "decode_peak_MiB": 651.07861328125,
+      "decode_over_base_MiB": 77.83642578125,
+      "visual_cache_MiB": 61.875,
+      "T_enc": 7920,
+      "tokens": 455
+     },
+     {
+      "name": "test_41.jpeg",
+      "latency_s": 2.0542760621756315,
+      "read_peak_MiB": 1145.998046875,
+      "decode_peak_MiB": 656.75,
+      "decode_over_base_MiB": 81.4375,
+      "visual_cache_MiB": 65.3125,
+      "T_enc": 8360,
+      "tokens": 477
+     },
+     {
+      "name": "test_42.jpeg",
+      "latency_s": 1.8566817827522755,
+      "read_peak_MiB": 1110.34912109375,
+      "decode_peak_MiB": 651.07861328125,
+      "decode_over_base_MiB": 77.83642578125,
+      "visual_cache_MiB": 61.875,
+      "T_enc": 7920,
+      "tokens": 425
+     },
+     {
+      "name": "test_43.jpeg",
+      "latency_s": 1.798117097467184,
+      "read_peak_MiB": 1145.998046875,
+      "decode_peak_MiB": 656.75,
+      "decode_over_base_MiB": 81.4375,
+      "visual_cache_MiB": 65.3125,
+      "T_enc": 8360,
+      "tokens": 415
+     },
+     {
+      "name": "test_44.jpeg",
+      "latency_s": 2.164030561223626,
+      "read_peak_MiB": 1110.34912109375,
+      "decode_peak_MiB": 651.07861328125,
+      "decode_over_base_MiB": 77.83642578125,
+      "visual_cache_MiB": 61.875,
+      "T_enc": 7920,
+      "tokens": 499
+     },
+     {
+      "name": "test_45.jpeg",
+      "latency_s": 2.0919827707111835,
+      "read_peak_MiB": 1145.998046875,
+      "decode_peak_MiB": 656.75,
+      "decode_over_base_MiB": 81.4375,
+      "visual_cache_MiB": 65.3125,
+      "T_enc": 8360,
+      "tokens": 480
+     },
+     {
+      "name": "test_46.jpeg",
+      "latency_s": 2.3345873411744833,
+      "read_peak_MiB": 1110.34912109375,
+      "decode_peak_MiB": 651.07861328125,
+      "decode_over_base_MiB": 77.83642578125,
+      "visual_cache_MiB": 61.875,
+      "T_enc": 7920,
+      "tokens": 539
+     },
+     {
+      "name": "test_47.jpeg",
+      "latency_s": 1.942069973796606,
+      "read_peak_MiB": 1145.998046875,
+      "decode_peak_MiB": 656.75,
+      "decode_over_base_MiB": 81.4375,
+      "visual_cache_MiB": 65.3125,
+      "T_enc": 8360,
+      "tokens": 450
+     },
+     {
+      "name": "test_48.jpeg",
+      "latency_s": 1.8122113198041916,
+      "read_peak_MiB": 1110.34912109375,
+      "decode_peak_MiB": 651.07861328125,
+      "decode_over_base_MiB": 77.83642578125,
+      "visual_cache_MiB": 61.875,
+      "T_enc": 7920,
+      "tokens": 412
+     },
+     {
+      "name": "test_49.jpeg",
+      "latency_s": 1.7223575413227081,
+      "read_peak_MiB": 1145.998046875,
+      "decode_peak_MiB": 656.75,
+      "decode_over_base_MiB": 81.4375,
+      "visual_cache_MiB": 65.3125,
+      "T_enc": 8360,
+      "tokens": 386
+     }
+    ],
+    "shared": [
+     {
+      "name": "test_0.jpeg",
+      "latency_s": 1.8663251381367445,
+      "read_peak_MiB": 1118.3828125,
+      "decode_peak_MiB": 591.83154296875,
+      "decode_over_base_MiB": 18.10693359375,
+      "visual_cache_MiB": 7.841796875,
+      "T_enc": 8030,
+      "tokens": 419
+     },
+     {
+      "name": "test_1.jpeg",
+      "latency_s": 1.7880680672824383,
+      "read_peak_MiB": 1158.38134765625,
+      "decode_peak_MiB": 594.630859375,
+      "decode_over_base_MiB": 18.5947265625,
+      "visual_cache_MiB": 8.3251953125,
+      "T_enc": 8525,
+      "tokens": 412
+     },
+     {
+      "name": "test_2.jpeg",
+      "latency_s": 2.4455830231308937,
+      "read_peak_MiB": 1118.3828125,
+      "decode_peak_MiB": 591.83251953125,
+      "decode_over_base_MiB": 18.10791015625,
+      "visual_cache_MiB": 7.841796875,
+      "T_enc": 8030,
+      "tokens": 573
+     },
+     {
+      "name": "test_3.jpeg",
+      "latency_s": 1.8818362560123205,
+      "read_peak_MiB": 1158.38134765625,
+      "decode_peak_MiB": 594.630859375,
+      "decode_over_base_MiB": 18.5947265625,
+      "visual_cache_MiB": 8.3251953125,
+      "T_enc": 8525,
+      "tokens": 435
+     },
+     {
+      "name": "test_4.jpeg",
+      "latency_s": 2.4575441479682922,
+      "read_peak_MiB": 1118.3828125,
+      "decode_peak_MiB": 591.8330078125,
+      "decode_over_base_MiB": 18.1083984375,
+      "visual_cache_MiB": 7.841796875,
+      "T_enc": 8030,
+      "tokens": 576
+     },
+     {
+      "name": "test_5.jpeg",
+      "latency_s": 1.8391521070152521,
+      "read_peak_MiB": 1158.38134765625,
+      "decode_peak_MiB": 594.630859375,
+      "decode_over_base_MiB": 18.5947265625,
+      "visual_cache_MiB": 8.3251953125,
+      "T_enc": 8525,
+      "tokens": 428
+     },
+     {
+      "name": "test_6.jpeg",
+      "latency_s": 2.224786140024662,
+      "read_peak_MiB": 1118.3828125,
+      "decode_peak_MiB": 591.83251953125,
+      "decode_over_base_MiB": 18.10791015625,
+      "visual_cache_MiB": 7.841796875,
+      "T_enc": 8030,
+      "tokens": 517
+     },
+     {
+      "name": "test_7.jpeg",
+      "latency_s": 2.0481811109930277,
+      "read_peak_MiB": 1158.38134765625,
+      "decode_peak_MiB": 594.63134765625,
+      "decode_over_base_MiB": 18.59521484375,
+      "visual_cache_MiB": 8.3251953125,
+      "T_enc": 8525,
+      "tokens": 461
+     },
+     {
+      "name": "test_8.jpeg",
+      "latency_s": 2.0910335164517164,
+      "read_peak_MiB": 1118.3828125,
+      "decode_peak_MiB": 591.83203125,
+      "decode_over_base_MiB": 18.107421875,
+      "visual_cache_MiB": 7.841796875,
+      "T_enc": 8030,
+      "tokens": 489
+     },
+     {
+      "name": "test_9.jpeg",
+      "latency_s": 1.8174150213599205,
+      "read_peak_MiB": 1158.38134765625,
+      "decode_peak_MiB": 594.630859375,
+      "decode_over_base_MiB": 18.5947265625,
+      "visual_cache_MiB": 8.3251953125,
+      "T_enc": 8525,
+      "tokens": 411
+     },
+     {
+      "name": "test_10.jpeg",
+      "latency_s": 2.2743124589323997,
+      "read_peak_MiB": 1118.3828125,
+      "decode_peak_MiB": 591.83251953125,
+      "decode_over_base_MiB": 18.10791015625,
+      "visual_cache_MiB": 7.841796875,
+      "T_enc": 8030,
+      "tokens": 535
+     },
+     {
+      "name": "test_11.jpeg",
+      "latency_s": 2.1255377493798733,
+      "read_peak_MiB": 1158.38134765625,
+      "decode_peak_MiB": 594.63134765625,
+      "decode_over_base_MiB": 18.59521484375,
+      "visual_cache_MiB": 8.3251953125,
+      "T_enc": 8525,
+      "tokens": 488
+     },
+     {
+      "name": "test_12.jpeg",
+      "latency_s": 2.127007495611906,
+      "read_peak_MiB": 1118.3828125,
+      "decode_peak_MiB": 591.83203125,
+      "decode_over_base_MiB": 18.107421875,
+      "visual_cache_MiB": 7.841796875,
+      "T_enc": 8030,
+      "tokens": 501
+     },
+     {
+      "name": "test_13.jpeg",
+      "latency_s": 1.9752894397825003,
+      "read_peak_MiB": 1158.38134765625,
+      "decode_peak_MiB": 594.63134765625,
+      "decode_over_base_MiB": 18.59521484375,
+      "visual_cache_MiB": 8.3251953125,
+      "T_enc": 8525,
+      "tokens": 466
+     },
+     {
+      "name": "test_14.jpeg",
+      "latency_s": 2.2809236254543066,
+      "read_peak_MiB": 1110.34912109375,
+      "decode_peak_MiB": 591.24169921875,
+      "decode_over_base_MiB": 17.99951171875,
+      "visual_cache_MiB": 7.734375,
+      "T_enc": 7920,
+      "tokens": 516
+     },
+     {
+      "name": "test_15.jpeg",
+      "latency_s": 2.0906836930662394,
+      "read_peak_MiB": 1158.38134765625,
+      "decode_peak_MiB": 594.63134765625,
+      "decode_over_base_MiB": 18.59521484375,
+      "visual_cache_MiB": 8.3251953125,
+      "T_enc": 8525,
+      "tokens": 472
+     },
+     {
+      "name": "test_16.jpeg",
+      "latency_s": 2.1977646686136723,
+      "read_peak_MiB": 1110.34912109375,
+      "decode_peak_MiB": 591.2412109375,
+      "decode_over_base_MiB": 17.9990234375,
+      "visual_cache_MiB": 7.734375,
+      "T_enc": 7920,
+      "tokens": 507
+     },
+     {
+      "name": "test_17.jpeg",
+      "latency_s": 2.4647036492824554,
+      "read_peak_MiB": 1152.0244140625,
+      "decode_peak_MiB": 594.25634765625,
+      "decode_over_base_MiB": 18.54150390625,
+      "visual_cache_MiB": 8.271484375,
+      "T_enc": 8470,
+      "tokens": 470
+     },
+     {
+      "name": "test_18.jpeg",
+      "latency_s": 2.000025497749448,
+      "read_peak_MiB": 1116.37353515625,
+      "decode_peak_MiB": 591.75146484375,
+      "decode_over_base_MiB": 18.18798828125,
+      "visual_cache_MiB": 7.7880859375,
+      "T_enc": 7975,
+      "tokens": 458
+     },
+     {
+      "name": "test_19.jpeg",
+      "latency_s": 2.086098061874509,
+      "read_peak_MiB": 1160.05810546875,
+      "decode_peak_MiB": 594.84619140625,
+      "decode_over_base_MiB": 18.64892578125,
+      "visual_cache_MiB": 8.37890625,
+      "T_enc": 8580,
+      "tokens": 369
+     },
+     {
+      "name": "test_20.jpeg",
+      "latency_s": 2.3392004277557135,
+      "read_peak_MiB": 1108.33984375,
+      "decode_peak_MiB": 591.4296875,
+      "decode_over_base_MiB": 18.3486328125,
+      "visual_cache_MiB": 7.6806640625,
+      "T_enc": 7865,
+      "tokens": 547
+     },
+     {
+      "name": "test_21.jpeg",
+      "latency_s": 2.0652181413024664,
+      "read_peak_MiB": 1160.05810546875,
+      "decode_peak_MiB": 594.84716796875,
+      "decode_over_base_MiB": 18.64990234375,
+      "visual_cache_MiB": 8.37890625,
+      "T_enc": 8580,
+      "tokens": 475
+     },
+     {
+      "name": "test_22.jpeg",
+      "latency_s": 2.38526439294219,
+      "read_peak_MiB": 1108.33984375,
+      "decode_peak_MiB": 591.4296875,
+      "decode_over_base_MiB": 18.3486328125,
+      "visual_cache_MiB": 7.6806640625,
+      "T_enc": 7865,
+      "tokens": 543
+     },
+     {
+      "name": "test_23.jpeg",
+      "latency_s": 2.184587277472019,
+      "read_peak_MiB": 1160.05810546875,
+      "decode_peak_MiB": 594.84716796875,
+      "decode_over_base_MiB": 18.64990234375,
+      "visual_cache_MiB": 8.37890625,
+      "T_enc": 8580,
+      "tokens": 500
+     },
+     {
+      "name": "test_24.jpeg",
+      "latency_s": 2.150802493095398,
+      "read_peak_MiB": 1108.33984375,
+      "decode_peak_MiB": 591.42919921875,
+      "decode_over_base_MiB": 18.34814453125,
+      "visual_cache_MiB": 7.6806640625,
+      "T_enc": 7865,
+      "tokens": 491
+     },
+     {
+      "name": "test_25.jpeg",
+      "latency_s": 2.0289122816175222,
+      "read_peak_MiB": 1154.03173828125,
+      "decode_peak_MiB": 594.33642578125,
+      "decode_over_base_MiB": 18.54150390625,
+      "visual_cache_MiB": 8.271484375,
+      "T_enc": 8470,
+      "tokens": 460
+     },
+     {
+      "name": "test_26.jpeg",
+      "latency_s": 2.0793318059295416,
+      "read_peak_MiB": 1114.36572265625,
+      "decode_peak_MiB": 591.67138671875,
+      "decode_over_base_MiB": 18.18798828125,
+      "visual_cache_MiB": 7.7880859375,
+      "T_enc": 7975,
+      "tokens": 489
+     },
+     {
+      "name": "test_27.jpeg",
+      "latency_s": 2.274425569921732,
+      "read_peak_MiB": 1150.01513671875,
+      "decode_peak_MiB": 594.0400390625,
+      "decode_over_base_MiB": 18.486328125,
+      "visual_cache_MiB": 8.2177734375,
+      "T_enc": 8415,
+      "tokens": 426
+     },
+     {
+      "name": "test_28.jpeg",
+      "latency_s": 2.291640691459179,
+      "read_peak_MiB": 1118.3828125,
+      "decode_peak_MiB": 591.83251953125,
+      "decode_over_base_MiB": 18.10791015625,
+      "visual_cache_MiB": 7.841796875,
+      "T_enc": 8030,
+      "tokens": 535
+     },
+     {
+      "name": "test_29.jpeg",
+      "latency_s": 2.052479123696685,
+      "read_peak_MiB": 1150.01513671875,
+      "decode_peak_MiB": 594.04052734375,
+      "decode_over_base_MiB": 18.48681640625,
+      "visual_cache_MiB": 8.2177734375,
+      "T_enc": 8415,
+      "tokens": 465
+     },
+     {
+      "name": "test_30.jpeg",
+      "latency_s": 2.3766935728490353,
+      "read_peak_MiB": 1118.3828125,
+      "decode_peak_MiB": 591.83251953125,
+      "decode_over_base_MiB": 18.10791015625,
+      "visual_cache_MiB": 7.841796875,
+      "T_enc": 8030,
+      "tokens": 558
+     },
+     {
+      "name": "test_31.jpeg",
+      "latency_s": 1.9833547919988632,
+      "read_peak_MiB": 1150.01513671875,
+      "decode_peak_MiB": 594.04052734375,
+      "decode_over_base_MiB": 18.48681640625,
+      "visual_cache_MiB": 8.2177734375,
+      "T_enc": 8415,
+      "tokens": 463
+     },
+     {
+      "name": "test_32.jpeg",
+      "latency_s": 2.074955500662327,
+      "read_peak_MiB": 1106.33203125,
+      "decode_peak_MiB": 591.34912109375,
+      "decode_over_base_MiB": 18.34814453125,
+      "visual_cache_MiB": 7.6806640625,
+      "T_enc": 7865,
+      "tokens": 482
+     },
+     {
+      "name": "test_33.jpeg",
+      "latency_s": 2.534076202660799,
+      "read_peak_MiB": 1145.998046875,
+      "decode_peak_MiB": 593.74560546875,
+      "decode_over_base_MiB": 18.43310546875,
+      "visual_cache_MiB": 8.1640625,
+      "T_enc": 8360,
+      "tokens": 474
+     },
+     {
+      "name": "test_34.jpeg",
+      "latency_s": 2.114630676805973,
+      "read_peak_MiB": 1110.34912109375,
+      "decode_peak_MiB": 591.2412109375,
+      "decode_over_base_MiB": 17.9990234375,
+      "visual_cache_MiB": 7.734375,
+      "T_enc": 7920,
+      "tokens": 488
+     },
+     {
+      "name": "test_35.jpeg",
+      "latency_s": 2.1412976570427418,
+      "read_peak_MiB": 1145.998046875,
+      "decode_peak_MiB": 593.74560546875,
+      "decode_over_base_MiB": 18.43310546875,
+      "visual_cache_MiB": 8.1640625,
+      "T_enc": 8360,
+      "tokens": 495
+     },
+     {
+      "name": "test_36.jpeg",
+      "latency_s": 2.2888143733143806,
+      "read_peak_MiB": 1110.34912109375,
+      "decode_peak_MiB": 591.24169921875,
+      "decode_over_base_MiB": 17.99951171875,
+      "visual_cache_MiB": 7.734375,
+      "T_enc": 7920,
+      "tokens": 529
+     },
+     {
+      "name": "test_37.jpeg",
+      "latency_s": 2.08929774351418,
+      "read_peak_MiB": 1145.998046875,
+      "decode_peak_MiB": 593.74560546875,
+      "decode_over_base_MiB": 18.43310546875,
+      "visual_cache_MiB": 8.1640625,
+      "T_enc": 8360,
+      "tokens": 484
+     },
+     {
+      "name": "test_38.jpeg",
+      "latency_s": 2.29415543936193,
+      "read_peak_MiB": 1110.34912109375,
+      "decode_peak_MiB": 591.24169921875,
+      "decode_over_base_MiB": 17.99951171875,
+      "visual_cache_MiB": 7.734375,
+      "T_enc": 7920,
+      "tokens": 526
+     },
+     {
+      "name": "test_39.jpeg",
+      "latency_s": 1.9861959610134363,
+      "read_peak_MiB": 1145.998046875,
+      "decode_peak_MiB": 593.74560546875,
+      "decode_over_base_MiB": 18.43310546875,
+      "visual_cache_MiB": 8.1640625,
+      "T_enc": 8360,
+      "tokens": 458
+     },
+     {
+      "name": "test_40.jpeg",
+      "latency_s": 1.964145738631487,
+      "read_peak_MiB": 1110.34912109375,
+      "decode_peak_MiB": 591.2412109375,
+      "decode_over_base_MiB": 17.9990234375,
+      "visual_cache_MiB": 7.734375,
+      "T_enc": 7920,
+      "tokens": 455
+     },
+     {
+      "name": "test_41.jpeg",
+      "latency_s": 2.0682591553777456,
+      "read_peak_MiB": 1145.998046875,
+      "decode_peak_MiB": 593.74560546875,
+      "decode_over_base_MiB": 18.43310546875,
+      "visual_cache_MiB": 8.1640625,
+      "T_enc": 8360,
+      "tokens": 477
+     },
+     {
+      "name": "test_42.jpeg",
+      "latency_s": 1.8518360555171967,
+      "read_peak_MiB": 1110.34912109375,
+      "decode_peak_MiB": 591.24072265625,
+      "decode_over_base_MiB": 17.99853515625,
+      "visual_cache_MiB": 7.734375,
+      "T_enc": 7920,
+      "tokens": 425
+     },
+     {
+      "name": "test_43.jpeg",
+      "latency_s": 1.831027116626501,
+      "read_peak_MiB": 1145.998046875,
+      "decode_peak_MiB": 593.7451171875,
+      "decode_over_base_MiB": 18.4326171875,
+      "visual_cache_MiB": 8.1640625,
+      "T_enc": 8360,
+      "tokens": 415
+     },
+     {
+      "name": "test_44.jpeg",
+      "latency_s": 2.21910815872252,
+      "read_peak_MiB": 1110.34912109375,
+      "decode_peak_MiB": 591.2412109375,
+      "decode_over_base_MiB": 17.9990234375,
+      "visual_cache_MiB": 7.734375,
+      "T_enc": 7920,
+      "tokens": 499
+     },
+     {
+      "name": "test_45.jpeg",
+      "latency_s": 2.1420056354254484,
+      "read_peak_MiB": 1145.998046875,
+      "decode_peak_MiB": 593.74560546875,
+      "decode_over_base_MiB": 18.43310546875,
+      "visual_cache_MiB": 8.1640625,
+      "T_enc": 8360,
+      "tokens": 480
+     },
+     {
+      "name": "test_46.jpeg",
+      "latency_s": 2.3482287246733904,
+      "read_peak_MiB": 1110.34912109375,
+      "decode_peak_MiB": 591.24169921875,
+      "decode_over_base_MiB": 17.99951171875,
+      "visual_cache_MiB": 7.734375,
+      "T_enc": 7920,
+      "tokens": 539
+     },
+     {
+      "name": "test_47.jpeg",
+      "latency_s": 1.9376342464238405,
+      "read_peak_MiB": 1145.998046875,
+      "decode_peak_MiB": 593.74560546875,
+      "decode_over_base_MiB": 18.43310546875,
+      "visual_cache_MiB": 8.1640625,
+      "T_enc": 8360,
+      "tokens": 450
+     },
+     {
+      "name": "test_48.jpeg",
+      "latency_s": 1.814179688692093,
+      "read_peak_MiB": 1110.34912109375,
+      "decode_peak_MiB": 591.24072265625,
+      "decode_over_base_MiB": 17.99853515625,
+      "visual_cache_MiB": 7.734375,
+      "T_enc": 7920,
+      "tokens": 412
+     },
+     {
+      "name": "test_49.jpeg",
+      "latency_s": 1.7188776433467865,
+      "read_peak_MiB": 1145.998046875,
+      "decode_peak_MiB": 593.7451171875,
+      "decode_over_base_MiB": 18.4326171875,
+      "visual_cache_MiB": 8.1640625,
+      "T_enc": 8360,
+      "tokens": 386
+     }
+    ]
+   }
+  },
+  "double_page": {
+   "aggregate": {
+    "per_layer": {
+     "latency_s": 2.0767858487864337,
+     "read_peak_MiB": 1730.4539184570312,
+     "decode_peak_MiB": 762.716796875,
+     "decode_over_base_MiB": 152.2332763671875,
+     "visual_cache_MiB": 128.2080078125,
+     "T_enc": 16410.625,
+     "tokens": 456.2083333333333,
+     "read_peak_MiB_max": 1740.998046875
+    },
+    "shared": {
+     "latency_s": 2.076166196182991,
+     "read_peak_MiB": 1730.4539184570312,
+     "decode_peak_MiB": 643.4371948242188,
+     "decode_over_base_MiB": 32.95367431640625,
+     "visual_cache_MiB": 16.0260009765625,
+     "T_enc": 16410.625,
+     "tokens": 456.2083333333333,
+     "read_peak_MiB_max": 1740.998046875
+    },
+    "identical": "24 of 24",
+    "latency_ratio_per_layer_over_shared": 1.0002984600195215
+   },
+   "per_sample": {
+    "per_layer": [
+     {
+      "name": "test_0.jpeg",
+      "latency_s": 1.7686132863163948,
+      "read_peak_MiB": 1740.998046875,
+      "decode_peak_MiB": 764.61962890625,
+      "decode_over_base_MiB": 153.5029296875,
+      "visual_cache_MiB": 129.3359375,
+      "T_enc": 16555,
+      "tokens": 386
+     },
+     {
+      "name": "test_1.jpeg",
+      "latency_s": 1.9645065031945705,
+      "read_peak_MiB": 1740.998046875,
+      "decode_peak_MiB": 764.61962890625,
+      "decode_over_base_MiB": 153.5029296875,
+      "visual_cache_MiB": 129.3359375,
+      "T_enc": 16555,
+      "tokens": 434
+     },
+     {
+      "name": "test_2.jpeg",
+      "latency_s": 1.9440542571246624,
+      "read_peak_MiB": 1740.998046875,
+      "decode_peak_MiB": 764.61962890625,
+      "decode_over_base_MiB": 153.5029296875,
+      "visual_cache_MiB": 129.3359375,
+      "T_enc": 16555,
+      "tokens": 428
+     },
+     {
+      "name": "test_3.jpeg",
+      "latency_s": 2.124893508851528,
+      "read_peak_MiB": 1740.998046875,
+      "decode_peak_MiB": 764.61962890625,
+      "decode_over_base_MiB": 153.5029296875,
+      "visual_cache_MiB": 129.3359375,
+      "T_enc": 16555,
+      "tokens": 461
+     },
+     {
+      "name": "test_4.jpeg",
+      "latency_s": 1.897689951583743,
+      "read_peak_MiB": 1740.998046875,
+      "decode_peak_MiB": 764.61962890625,
+      "decode_over_base_MiB": 153.5029296875,
+      "visual_cache_MiB": 129.3359375,
+      "T_enc": 16555,
+      "tokens": 411
+     },
+     {
+      "name": "test_5.jpeg",
+      "latency_s": 2.2441203109920025,
+      "read_peak_MiB": 1740.998046875,
+      "decode_peak_MiB": 764.61962890625,
+      "decode_over_base_MiB": 153.5029296875,
+      "visual_cache_MiB": 129.3359375,
+      "T_enc": 16555,
+      "tokens": 501
+     },
+     {
+      "name": "test_6.jpeg",
+      "latency_s": 2.5092153269797564,
+      "read_peak_MiB": 1732.96435546875,
+      "decode_peak_MiB": 763.169921875,
+      "decode_over_base_MiB": 152.53564453125,
+      "visual_cache_MiB": 128.4765625,
+      "T_enc": 16445,
+      "tokens": 467
+     },
+     {
+      "name": "test_7.jpeg",
+      "latency_s": 2.1077737361192703,
+      "read_peak_MiB": 1732.96435546875,
+      "decode_peak_MiB": 763.169921875,
+      "decode_over_base_MiB": 152.53564453125,
+      "visual_cache_MiB": 128.4765625,
+      "T_enc": 16445,
+      "tokens": 472
+     },
+     {
+      "name": "test_8.jpeg",
+      "latency_s": 2.101559165865183,
+      "read_peak_MiB": 1732.96435546875,
+      "decode_peak_MiB": 763.169921875,
+      "decode_over_base_MiB": 152.53564453125,
+      "visual_cache_MiB": 128.4765625,
+      "T_enc": 16445,
+      "tokens": 471
+     },
+     {
+      "name": "test_9.jpeg",
+      "latency_s": 1.784573245793581,
+      "read_peak_MiB": 1732.96435546875,
+      "decode_peak_MiB": 763.169921875,
+      "decode_over_base_MiB": 152.53564453125,
+      "visual_cache_MiB": 128.4765625,
+      "T_enc": 16445,
+      "tokens": 395
+     },
+     {
+      "name": "test_10.jpeg",
+      "latency_s": 2.1265572980046272,
+      "read_peak_MiB": 1732.96435546875,
+      "decode_peak_MiB": 763.169921875,
+      "decode_over_base_MiB": 152.53564453125,
+      "visual_cache_MiB": 128.4765625,
+      "T_enc": 16445,
+      "tokens": 476
+     },
+     {
+      "name": "test_11.jpeg",
+      "latency_s": 2.2325705140829086,
+      "read_peak_MiB": 1732.96435546875,
+      "decode_peak_MiB": 763.169921875,
+      "decode_over_base_MiB": 152.53564453125,
+      "visual_cache_MiB": 128.4765625,
+      "T_enc": 16445,
+      "tokens": 501
+     },
+     {
+      "name": "test_12.jpeg",
+      "latency_s": 2.0721177626401186,
+      "read_peak_MiB": 1732.96435546875,
+      "decode_peak_MiB": 763.169921875,
+      "decode_over_base_MiB": 152.53564453125,
+      "visual_cache_MiB": 128.4765625,
+      "T_enc": 16445,
+      "tokens": 461
+     },
+     {
+      "name": "test_13.jpeg",
+      "latency_s": 1.918564347550273,
+      "read_peak_MiB": 1732.96435546875,
+      "decode_peak_MiB": 763.169921875,
+      "decode_over_base_MiB": 152.53564453125,
+      "visual_cache_MiB": 128.4765625,
+      "T_enc": 16445,
+      "tokens": 427
+     },
+     {
+      "name": "test_14.jpeg",
+      "latency_s": 2.065568847581744,
+      "read_peak_MiB": 1732.96435546875,
+      "decode_peak_MiB": 763.169921875,
+      "decode_over_base_MiB": 152.53564453125,
+      "visual_cache_MiB": 128.4765625,
+      "T_enc": 16445,
+      "tokens": 463
+     },
+     {
+      "name": "test_15.jpeg",
+      "latency_s": 2.092932015657425,
+      "read_peak_MiB": 1720.9140625,
+      "decode_peak_MiB": 760.9951171875,
+      "decode_over_base_MiB": 151.08447265625,
+      "visual_cache_MiB": 127.1875,
+      "T_enc": 16280,
+      "tokens": 463
+     },
+     {
+      "name": "test_16.jpeg",
+      "latency_s": 2.13507629185915,
+      "read_peak_MiB": 1720.9140625,
+      "decode_peak_MiB": 760.9951171875,
+      "decode_over_base_MiB": 151.08447265625,
+      "visual_cache_MiB": 127.1875,
+      "T_enc": 16280,
+      "tokens": 474
+     },
+     {
+      "name": "test_17.jpeg",
+      "latency_s": 2.2069230563938618,
+      "read_peak_MiB": 1720.9140625,
+      "decode_peak_MiB": 760.9951171875,
+      "decode_over_base_MiB": 151.08447265625,
+      "visual_cache_MiB": 127.1875,
+      "T_enc": 16280,
+      "tokens": 495
+     },
+     {
+      "name": "test_18.jpeg",
+      "latency_s": 2.2095534540712833,
+      "read_peak_MiB": 1720.9140625,
+      "decode_peak_MiB": 760.9951171875,
+      "decode_over_base_MiB": 151.08447265625,
+      "visual_cache_MiB": 127.1875,
+      "T_enc": 16280,
+      "tokens": 484
+     },
+     {
+      "name": "test_19.jpeg",
+      "latency_s": 2.0792278815060854,
+      "read_peak_MiB": 1720.9140625,
+      "decode_peak_MiB": 760.9951171875,
+      "decode_over_base_MiB": 151.08447265625,
+      "visual_cache_MiB": 127.1875,
+      "T_enc": 16280,
+      "tokens": 458
+     },
+     {
+      "name": "test_20.jpeg",
+      "latency_s": 2.157157799229026,
+      "read_peak_MiB": 1720.9140625,
+      "decode_peak_MiB": 760.9951171875,
+      "decode_over_base_MiB": 151.08447265625,
+      "visual_cache_MiB": 127.1875,
+      "T_enc": 16280,
+      "tokens": 477
+     },
+     {
+      "name": "test_21.jpeg",
+      "latency_s": 1.8907274082303047,
+      "read_peak_MiB": 1720.9140625,
+      "decode_peak_MiB": 760.9951171875,
+      "decode_over_base_MiB": 151.08447265625,
+      "visual_cache_MiB": 127.1875,
+      "T_enc": 16280,
+      "tokens": 415
+     },
+     {
+      "name": "test_22.jpeg",
+      "latency_s": 2.165681755170226,
+      "read_peak_MiB": 1720.9140625,
+      "decode_peak_MiB": 760.9951171875,
+      "decode_over_base_MiB": 151.08447265625,
+      "visual_cache_MiB": 127.1875,
+      "T_enc": 16280,
+      "tokens": 480
+     },
+     {
+      "name": "test_23.jpeg",
+      "latency_s": 2.0432026460766792,
+      "read_peak_MiB": 1720.9140625,
+      "decode_peak_MiB": 760.9951171875,
+      "decode_over_base_MiB": 151.08447265625,
+      "visual_cache_MiB": 127.1875,
+      "T_enc": 16280,
+      "tokens": 449
+     }
+    ],
+    "shared": [
+     {
+      "name": "test_0.jpeg",
+      "latency_s": 1.7595107778906822,
+      "read_peak_MiB": 1740.998046875,
+      "decode_peak_MiB": 644.3525390625,
+      "decode_over_base_MiB": 33.23583984375,
+      "visual_cache_MiB": 16.1669921875,
+      "T_enc": 16555,
+      "tokens": 386
+     },
+     {
+      "name": "test_1.jpeg",
+      "latency_s": 1.9511452242732048,
+      "read_peak_MiB": 1740.998046875,
+      "decode_peak_MiB": 644.3525390625,
+      "decode_over_base_MiB": 33.23583984375,
+      "visual_cache_MiB": 16.1669921875,
+      "T_enc": 16555,
+      "tokens": 434
+     },
+     {
+      "name": "test_2.jpeg",
+      "latency_s": 1.985003251582384,
+      "read_peak_MiB": 1740.998046875,
+      "decode_peak_MiB": 644.3525390625,
+      "decode_over_base_MiB": 33.23583984375,
+      "visual_cache_MiB": 16.1669921875,
+      "T_enc": 16555,
+      "tokens": 428
+     },
+     {
+      "name": "test_3.jpeg",
+      "latency_s": 2.0769298393279314,
+      "read_peak_MiB": 1740.998046875,
+      "decode_peak_MiB": 644.3525390625,
+      "decode_over_base_MiB": 33.23583984375,
+      "visual_cache_MiB": 16.1669921875,
+      "T_enc": 16555,
+      "tokens": 461
+     },
+     {
+      "name": "test_4.jpeg",
+      "latency_s": 1.881101205945015,
+      "read_peak_MiB": 1740.998046875,
+      "decode_peak_MiB": 644.3525390625,
+      "decode_over_base_MiB": 33.23583984375,
+      "visual_cache_MiB": 16.1669921875,
+      "T_enc": 16555,
+      "tokens": 411
+     },
+     {
+      "name": "test_5.jpeg",
+      "latency_s": 2.252768147736788,
+      "read_peak_MiB": 1740.998046875,
+      "decode_peak_MiB": 644.3525390625,
+      "decode_over_base_MiB": 33.23583984375,
+      "visual_cache_MiB": 16.1669921875,
+      "T_enc": 16555,
+      "tokens": 501
+     },
+     {
+      "name": "test_6.jpeg",
+      "latency_s": 2.109057167544961,
+      "read_peak_MiB": 1732.96435546875,
+      "decode_peak_MiB": 643.6552734375,
+      "decode_over_base_MiB": 33.02099609375,
+      "visual_cache_MiB": 16.0595703125,
+      "T_enc": 16445,
+      "tokens": 467
+     },
+     {
+      "name": "test_7.jpeg",
+      "latency_s": 2.1136263757944107,
+      "read_peak_MiB": 1732.96435546875,
+      "decode_peak_MiB": 643.6552734375,
+      "decode_over_base_MiB": 33.02099609375,
+      "visual_cache_MiB": 16.0595703125,
+      "T_enc": 16445,
+      "tokens": 472
+     },
+     {
+      "name": "test_8.jpeg",
+      "latency_s": 2.10646490752697,
+      "read_peak_MiB": 1732.96435546875,
+      "decode_peak_MiB": 643.6552734375,
+      "decode_over_base_MiB": 33.02099609375,
+      "visual_cache_MiB": 16.0595703125,
+      "T_enc": 16445,
+      "tokens": 471
+     },
+     {
+      "name": "test_9.jpeg",
+      "latency_s": 1.7915007006376982,
+      "read_peak_MiB": 1732.96435546875,
+      "decode_peak_MiB": 643.6552734375,
+      "decode_over_base_MiB": 33.02099609375,
+      "visual_cache_MiB": 16.0595703125,
+      "T_enc": 16445,
+      "tokens": 395
+     },
+     {
+      "name": "test_10.jpeg",
+      "latency_s": 2.1194499265402555,
+      "read_peak_MiB": 1732.96435546875,
+      "decode_peak_MiB": 643.6552734375,
+      "decode_over_base_MiB": 33.02099609375,
+      "visual_cache_MiB": 16.0595703125,
+      "T_enc": 16445,
+      "tokens": 476
+     },
+     {
+      "name": "test_11.jpeg",
+      "latency_s": 2.230359308421612,
+      "read_peak_MiB": 1732.96435546875,
+      "decode_peak_MiB": 643.6552734375,
+      "decode_over_base_MiB": 33.02099609375,
+      "visual_cache_MiB": 16.0595703125,
+      "T_enc": 16445,
+      "tokens": 501
+     },
+     {
+      "name": "test_12.jpeg",
+      "latency_s": 2.0863954573869705,
+      "read_peak_MiB": 1732.96435546875,
+      "decode_peak_MiB": 643.6552734375,
+      "decode_over_base_MiB": 33.02099609375,
+      "visual_cache_MiB": 16.0595703125,
+      "T_enc": 16445,
+      "tokens": 461
+     },
+     {
+      "name": "test_13.jpeg",
+      "latency_s": 1.914068365469575,
+      "read_peak_MiB": 1732.96435546875,
+      "decode_peak_MiB": 643.6552734375,
+      "decode_over_base_MiB": 33.02099609375,
+      "visual_cache_MiB": 16.0595703125,
+      "T_enc": 16445,
+      "tokens": 427
+     },
+     {
+      "name": "test_14.jpeg",
+      "latency_s": 2.05758173763752,
+      "read_peak_MiB": 1732.96435546875,
+      "decode_peak_MiB": 643.6552734375,
+      "decode_over_base_MiB": 33.02099609375,
+      "visual_cache_MiB": 16.0595703125,
+      "T_enc": 16445,
+      "tokens": 463
+     },
+     {
+      "name": "test_15.jpeg",
+      "latency_s": 2.5499738678336143,
+      "read_peak_MiB": 1720.9140625,
+      "decode_peak_MiB": 642.60888671875,
+      "decode_over_base_MiB": 32.6982421875,
+      "visual_cache_MiB": 15.8984375,
+      "T_enc": 16280,
+      "tokens": 463
+     },
+     {
+      "name": "test_16.jpeg",
+      "latency_s": 2.1207166835665703,
+      "read_peak_MiB": 1720.9140625,
+      "decode_peak_MiB": 642.60888671875,
+      "decode_over_base_MiB": 32.6982421875,
+      "visual_cache_MiB": 15.8984375,
+      "T_enc": 16280,
+      "tokens": 474
+     },
+     {
+      "name": "test_17.jpeg",
+      "latency_s": 2.2037128023803234,
+      "read_peak_MiB": 1720.9140625,
+      "decode_peak_MiB": 642.60888671875,
+      "decode_over_base_MiB": 32.6982421875,
+      "visual_cache_MiB": 15.8984375,
+      "T_enc": 16280,
+      "tokens": 495
+     },
+     {
+      "name": "test_18.jpeg",
+      "latency_s": 2.212262285873294,
+      "read_peak_MiB": 1720.9140625,
+      "decode_peak_MiB": 642.60888671875,
+      "decode_over_base_MiB": 32.6982421875,
+      "visual_cache_MiB": 15.8984375,
+      "T_enc": 16280,
+      "tokens": 484
+     },
+     {
+      "name": "test_19.jpeg",
+      "latency_s": 2.0721344016492367,
+      "read_peak_MiB": 1720.9140625,
+      "decode_peak_MiB": 642.60888671875,
+      "decode_over_base_MiB": 32.6982421875,
+      "visual_cache_MiB": 15.8984375,
+      "T_enc": 16280,
+      "tokens": 458
+     },
+     {
+      "name": "test_20.jpeg",
+      "latency_s": 2.1408802550286055,
+      "read_peak_MiB": 1720.9140625,
+      "decode_peak_MiB": 642.60888671875,
+      "decode_over_base_MiB": 32.6982421875,
+      "visual_cache_MiB": 15.8984375,
+      "T_enc": 16280,
+      "tokens": 477
+     },
+     {
+      "name": "test_21.jpeg",
+      "latency_s": 1.8899485431611538,
+      "read_peak_MiB": 1720.9140625,
+      "decode_peak_MiB": 642.60888671875,
+      "decode_over_base_MiB": 32.6982421875,
+      "visual_cache_MiB": 15.8984375,
+      "T_enc": 16280,
+      "tokens": 415
+     },
+     {
+      "name": "test_22.jpeg",
+      "latency_s": 2.157184489071369,
+      "read_peak_MiB": 1720.9140625,
+      "decode_peak_MiB": 642.60888671875,
+      "decode_over_base_MiB": 32.6982421875,
+      "visual_cache_MiB": 15.8984375,
+      "T_enc": 16280,
+      "tokens": 480
+     },
+     {
+      "name": "test_23.jpeg",
+      "latency_s": 2.046212986111641,
+      "read_peak_MiB": 1720.9140625,
+      "decode_peak_MiB": 642.60888671875,
+      "decode_over_base_MiB": 32.6982421875,
+      "visual_cache_MiB": 15.8984375,
+      "T_enc": 16280,
+      "tokens": 449
+     }
+    ]
+   }
+  },
+  "triple_page": {
+   "aggregate": {
+    "per_layer": {
+     "latency_s": 2.3249806037638336,
+     "read_peak_MiB": 2328.604766845703,
+     "decode_peak_MiB": 870.9302368164062,
+     "decode_over_base_MiB": 224.14743041992188,
+     "visual_cache_MiB": 192.09716796875,
+     "T_enc": 24588.4375,
+     "tokens": 471.5625,
+     "read_peak_MiB_max": 2363.6142578125
+    },
+    "shared": {
+     "latency_s": 2.2906901815440506,
+     "read_peak_MiB": 2328.604766845703,
+     "decode_peak_MiB": 695.7165222167969,
+     "decode_over_base_MiB": 48.9337158203125,
+     "visual_cache_MiB": 24.01214599609375,
+     "T_enc": 24588.4375,
+     "tokens": 471.5625,
+     "read_peak_MiB_max": 2363.6142578125
+    },
+    "identical": "16 of 16",
+    "latency_ratio_per_layer_over_shared": 1.014969471863135
+   },
+   "per_sample": {
+    "per_layer": [
+     {
+      "name": "test_0.jpeg",
+      "latency_s": 2.0207415744662285,
+      "read_peak_MiB": 2324.830078125,
+      "decode_peak_MiB": 870.08837890625,
+      "decode_over_base_MiB": 223.63330078125,
+      "visual_cache_MiB": 191.640625,
+      "T_enc": 24530,
+      "tokens": 420
+     },
+     {
+      "name": "test_1.jpeg",
+      "latency_s": 2.070503816008568,
+      "read_peak_MiB": 2363.6142578125,
+      "decode_peak_MiB": 876.97900390625,
+      "decode_over_base_MiB": 228.4697265625,
+      "visual_cache_MiB": 195.9375,
+      "T_enc": 25080,
+      "tokens": 435
+     },
+     {
+      "name": "test_2.jpeg",
+      "latency_s": 2.4716554395854473,
+      "read_peak_MiB": 2324.830078125,
+      "decode_peak_MiB": 870.08837890625,
+      "decode_over_base_MiB": 223.63330078125,
+      "visual_cache_MiB": 191.640625,
+      "T_enc": 24530,
+      "tokens": 517
+     },
+     {
+      "name": "test_3.jpeg",
+      "latency_s": 1.9675268847495317,
+      "read_peak_MiB": 2363.6142578125,
+      "decode_peak_MiB": 876.97900390625,
+      "decode_over_base_MiB": 228.4697265625,
+      "visual_cache_MiB": 195.9375,
+      "T_enc": 25080,
+      "tokens": 411
+     },
+     {
+      "name": "test_4.jpeg",
+      "latency_s": 2.71647079102695,
+      "read_peak_MiB": 2315.9130859375,
+      "decode_peak_MiB": 868.79931640625,
+      "decode_over_base_MiB": 222.666015625,
+      "visual_cache_MiB": 190.78125,
+      "T_enc": 24420,
+      "tokens": 501
+     },
+     {
+      "name": "test_5.jpeg",
+      "latency_s": 2.1567083690315485,
+      "read_peak_MiB": 2349.55419921875,
+      "decode_peak_MiB": 874.53076171875,
+      "decode_over_base_MiB": 226.53564453125,
+      "visual_cache_MiB": 194.21875,
+      "T_enc": 24860,
+      "tokens": 454
+     },
+     {
+      "name": "test_6.jpeg",
+      "latency_s": 2.5449817795306444,
+      "read_peak_MiB": 2313.90576171875,
+      "decode_peak_MiB": 868.23583984375,
+      "decode_over_base_MiB": 222.1826171875,
+      "visual_cache_MiB": 190.3515625,
+      "T_enc": 24365,
+      "tokens": 458
+     },
+     {
+      "name": "test_7.jpeg",
+      "latency_s": 2.2435455322265625,
+      "read_peak_MiB": 2357.587890625,
+      "decode_peak_MiB": 875.60986328125,
+      "decode_over_base_MiB": 227.5029296875,
+      "visual_cache_MiB": 195.078125,
+      "T_enc": 24970,
+      "tokens": 476
+     },
+     {
+      "name": "test_8.jpeg",
+      "latency_s": 2.7307290602475405,
+      "read_peak_MiB": 2305.8720703125,
+      "decode_peak_MiB": 866.947265625,
+      "decode_over_base_MiB": 221.21533203125,
+      "visual_cache_MiB": 189.4921875,
+      "T_enc": 24255,
+      "tokens": 503
+     },
+     {
+      "name": "test_9.jpeg",
+      "latency_s": 2.0431438833475113,
+      "read_peak_MiB": 2347.546875,
+      "decode_peak_MiB": 874.53076171875,
+      "decode_over_base_MiB": 226.53564453125,
+      "visual_cache_MiB": 194.21875,
+      "T_enc": 24860,
+      "tokens": 427
+     },
+     {
+      "name": "test_10.jpeg",
+      "latency_s": 2.561871511861682,
+      "read_peak_MiB": 2303.86279296875,
+      "decode_peak_MiB": 866.86669921875,
+      "decode_over_base_MiB": 221.21533203125,
+      "visual_cache_MiB": 189.4921875,
+      "T_enc": 24255,
+      "tokens": 558
+     },
+     {
+      "name": "test_11.jpeg",
+      "latency_s": 2.2529143691062927,
+      "read_peak_MiB": 2331.4794921875,
+      "decode_peak_MiB": 871.357421875,
+      "decode_over_base_MiB": 224.60107421875,
+      "visual_cache_MiB": 192.5,
+      "T_enc": 24640,
+      "tokens": 474
+     },
+     {
+      "name": "test_12.jpeg",
+      "latency_s": 2.8484472427517176,
+      "read_peak_MiB": 2296.05322265625,
+      "decode_peak_MiB": 865.578125,
+      "decode_over_base_MiB": 220.248046875,
+      "visual_cache_MiB": 188.6328125,
+      "T_enc": 24145,
+      "tokens": 529
+     },
+     {
+      "name": "test_13.jpeg",
+      "latency_s": 2.2465952672064304,
+      "read_peak_MiB": 2331.4794921875,
+      "decode_peak_MiB": 871.357421875,
+      "decode_over_base_MiB": 224.60107421875,
+      "visual_cache_MiB": 192.5,
+      "T_enc": 24640,
+      "tokens": 476
+     },
+     {
+      "name": "test_14.jpeg",
+      "latency_s": 2.0119574647396803,
+      "read_peak_MiB": 2296.05322265625,
+      "decode_peak_MiB": 865.578125,
+      "decode_over_base_MiB": 220.248046875,
+      "visual_cache_MiB": 188.6328125,
+      "T_enc": 24145,
+      "tokens": 425
+     },
+     {
+      "name": "test_15.jpeg",
+      "latency_s": 2.311896674335003,
+      "read_peak_MiB": 2331.4794921875,
+      "decode_peak_MiB": 871.357421875,
+      "decode_over_base_MiB": 224.60107421875,
+      "visual_cache_MiB": 192.5,
+      "T_enc": 24640,
+      "tokens": 481
+     }
+    ],
+    "shared": [
+     {
+      "name": "test_0.jpeg",
+      "latency_s": 2.013423627242446,
+      "read_peak_MiB": 2324.830078125,
+      "decode_peak_MiB": 695.2744140625,
+      "decode_over_base_MiB": 48.8193359375,
+      "visual_cache_MiB": 23.955078125,
+      "T_enc": 24530,
+      "tokens": 420
+     },
+     {
+      "name": "test_1.jpeg",
+      "latency_s": 2.0668118447065353,
+      "read_peak_MiB": 2363.6142578125,
+      "decode_peak_MiB": 698.4033203125,
+      "decode_over_base_MiB": 49.89404296875,
+      "visual_cache_MiB": 24.4921875,
+      "T_enc": 25080,
+      "tokens": 435
+     },
+     {
+      "name": "test_2.jpeg",
+      "latency_s": 2.3922940250486135,
+      "read_peak_MiB": 2324.830078125,
+      "decode_peak_MiB": 695.2744140625,
+      "decode_over_base_MiB": 48.8193359375,
+      "visual_cache_MiB": 23.955078125,
+      "T_enc": 24530,
+      "tokens": 517
+     },
+     {
+      "name": "test_3.jpeg",
+      "latency_s": 1.9667631462216377,
+      "read_peak_MiB": 2363.6142578125,
+      "decode_peak_MiB": 698.4033203125,
+      "decode_over_base_MiB": 49.89404296875,
+      "visual_cache_MiB": 24.4921875,
+      "T_enc": 25080,
+      "tokens": 411
+     },
+     {
+      "name": "test_4.jpeg",
+      "latency_s": 2.324512926861644,
+      "read_peak_MiB": 2315.9130859375,
+      "decode_peak_MiB": 694.73779296875,
+      "decode_over_base_MiB": 48.6044921875,
+      "visual_cache_MiB": 23.84765625,
+      "T_enc": 24420,
+      "tokens": 501
+     },
+     {
+      "name": "test_5.jpeg",
+      "latency_s": 2.5264630764722824,
+      "read_peak_MiB": 2349.55419921875,
+      "decode_peak_MiB": 697.45947265625,
+      "decode_over_base_MiB": 49.46435546875,
+      "visual_cache_MiB": 24.27734375,
+      "T_enc": 24860,
+      "tokens": 454
+     },
+     {
+      "name": "test_6.jpeg",
+      "latency_s": 2.145565263926983,
+      "read_peak_MiB": 2313.90576171875,
+      "decode_peak_MiB": 694.55029296875,
+      "decode_over_base_MiB": 48.4970703125,
+      "visual_cache_MiB": 23.7939453125,
+      "T_enc": 24365,
+      "tokens": 458
+     },
+     {
+      "name": "test_7.jpeg",
+      "latency_s": 2.6350719705224037,
+      "read_peak_MiB": 2357.587890625,
+      "decode_peak_MiB": 697.7861328125,
+      "decode_over_base_MiB": 49.67919921875,
+      "visual_cache_MiB": 24.384765625,
+      "T_enc": 24970,
+      "tokens": 476
+     },
+     {
+      "name": "test_8.jpeg",
+      "latency_s": 2.3340440168976784,
+      "read_peak_MiB": 2305.8720703125,
+      "decode_peak_MiB": 694.01416015625,
+      "decode_over_base_MiB": 48.2822265625,
+      "visual_cache_MiB": 23.6865234375,
+      "T_enc": 24255,
+      "tokens": 503
+     },
+     {
+      "name": "test_9.jpeg",
+      "latency_s": 2.0374143831431866,
+      "read_peak_MiB": 2347.546875,
+      "decode_peak_MiB": 697.45947265625,
+      "decode_over_base_MiB": 49.46435546875,
+      "visual_cache_MiB": 24.27734375,
+      "T_enc": 24860,
+      "tokens": 427
+     },
+     {
+      "name": "test_10.jpeg",
+      "latency_s": 2.5530321318656206,
+      "read_peak_MiB": 2303.86279296875,
+      "decode_peak_MiB": 693.93359375,
+      "decode_over_base_MiB": 48.2822265625,
+      "visual_cache_MiB": 23.6865234375,
+      "T_enc": 24255,
+      "tokens": 558
+     },
+     {
+      "name": "test_11.jpeg",
+      "latency_s": 2.617934126406908,
+      "read_peak_MiB": 2331.4794921875,
+      "decode_peak_MiB": 695.791015625,
+      "decode_over_base_MiB": 49.03466796875,
+      "visual_cache_MiB": 24.0625,
+      "T_enc": 24640,
+      "tokens": 474
+     },
+     {
+      "name": "test_12.jpeg",
+      "latency_s": 2.4823607206344604,
+      "read_peak_MiB": 2296.05322265625,
+      "decode_peak_MiB": 693.3974609375,
+      "decode_over_base_MiB": 48.0673828125,
+      "visual_cache_MiB": 23.5791015625,
+      "T_enc": 24145,
+      "tokens": 529
+     },
+     {
+      "name": "test_13.jpeg",
+      "latency_s": 2.2509480826556683,
+      "read_peak_MiB": 2331.4794921875,
+      "decode_peak_MiB": 695.791015625,
+      "decode_over_base_MiB": 49.03466796875,
+      "visual_cache_MiB": 24.0625,
+      "T_enc": 24640,
+      "tokens": 476
+     },
+     {
+      "name": "test_14.jpeg",
+      "latency_s": 1.9979946408420801,
+      "read_peak_MiB": 2296.05322265625,
+      "decode_peak_MiB": 693.3974609375,
+      "decode_over_base_MiB": 48.0673828125,
+      "visual_cache_MiB": 23.5791015625,
+      "T_enc": 24145,
+      "tokens": 425
+     },
+     {
+      "name": "test_15.jpeg",
+      "latency_s": 2.3064089212566614,
+      "read_peak_MiB": 2331.4794921875,
+      "decode_peak_MiB": 695.791015625,
+      "decode_over_base_MiB": 49.03466796875,
+      "visual_cache_MiB": 24.0625,
+      "T_enc": 24640,
+      "tokens": 481
+     }
+    ]
+   }
+  }
+ }
+}

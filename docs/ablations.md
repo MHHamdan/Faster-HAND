@@ -81,8 +81,22 @@ evaluations reached 4.62 % or better against E5's 0 of 277.
 Sharing weights reduces storage, not computation: every decoder layer still applies the
 projection to the encoder features, only the stored tensor is reused. The FLOPs, latency and
 activation memory *cannot* fall, and 1.012× is noise around unity, well inside the ±9 %
-session variation. **E4 is a parameter-count and checkpoint-size result. It must never be
-quoted as a speed or memory result.**
+session variation. **E4 is not a speed result.**
+
+*Update (cache computed once).* The measurement above kept one visual K/V cache per layer: eight
+identical copies, since every layer applies the same projection to the same tensor.
+`GlobalAttDecoder` now points every layer at one cache holder, so K and V are computed and stored
+once per document (`tools/kv_memory_bench.py`, same E4 weights, one session, AMP, test splits;
+`experiments/benchmark_suite/profiling/kv_memory_bench.json`):
+
+| scale | visual cache, per layer → shared | decoding-phase peak | whole-read peak | identical | latency ratio |
+|---|---|---|---|---|---|
+| page | 64.1 → 8.0 MiB | 655 → 593 MiB (**−9.4 %**) | 1,133 MiB, unchanged | 50/50 | 0.99× |
+| double | 128.2 → 16.0 MiB | 763 → 643 MiB (**−15.6 %**) | 1,730 MiB, unchanged | 24/24 | 1.01× |
+| triple | 192.1 → 24.0 MiB | 871 → 696 MiB (**−20.1 %**) | 2,329 MiB, unchanged | 16/16 | 1.02× |
+
+At batch size 1 the whole-read peak is the encoder's and does not move; the saving is in the
+decoding phase only.
 
 ### 1.3 Decoder depth 8 → 6 — E5. **Gate: FAIL. Paired test: indistinguishable.**
 

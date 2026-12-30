@@ -24,7 +24,7 @@ sed -nE 's/^\| `([^`]+)` \| `([0-9a-f]{64})`.*/\2  \1/p' release/MANIFEST.md > /
 sha256sum -c /tmp/hand.sha256
 ```
 
-**323 files, 15,743,888 bytes.** Generated 2026-10-05. Regenerate with this script after any change to the tree.
+**325 files, 15,807,579 bytes.** Generated 2026-12-29. Regenerate with this script after any change to the tree.
 
 
 ## Root — project metadata, environment, licence
@@ -46,7 +46,7 @@ sha256sum -c /tmp/hand.sha256
 | File | SHA-256 | Bytes |
 |---|---|---:|
 | `docs/REPRODUCIBILITY_ARTIFACTS.md` | `97f92b31db106e73a76db38741578fad2e399ff5a952114ed1fdb3dc4b36bd15` | 20,434 |
-| `docs/ablations.md` | `ce0fd65c09e2b016a18f2b075c135acb940851279f73f227ba32876c54f7fda9` | 13,378 |
+| `docs/ablations.md` | `fbb43b90643ebbdfadd962e0a40473c87784d4b34527ad1ba1b3aa6afd81de05` | 14,307 |
 | `docs/assets/decoding_test_11.png` | `aa37d283e10676ffa1478685a90e74582f12b7a1430f77739dac416a9879ccc3` | 429,165 |
 | `docs/assets/decoding_test_11_speculative.png` | `5059ef4c7d14de17a92c40dd25af1cbb86c1a2670846aca7a4d46dc41a391045` | 66,882 |
 | `docs/assets/hand_architecture.png` | `7aa5a2f0aa8a94d1f86e0239f72c44e8770f64c022e27d226cf6681170a907aa` | 206,151 |
@@ -118,7 +118,7 @@ sha256sum -c /tmp/hand.sha256
 | `hand/basic/utils.py` | `f3e830eaeeff09eed28c9cc0c874d6485fab184ad4f4e50cbb8c2d56dce35376` | 8,726 |
 | `hand/models/__init__.py` | `1fee96d97219c96c95e75ad7a05083d7310fac6bd3fb1ea482d6a50dc94f9f84` | 365 |
 | `hand/models/baseline/__init__.py` | `386e45a99523392bb898de03ada1f7b3964683c796490b9e9316fca573258053` | 480 |
-| `hand/models/baseline/attention.py` | `68d726cbf5c4603d12d7225d1227f6d9b8d37876cafb2969cfd2d6afa7787287` | 20,549 |
+| `hand/models/baseline/attention.py` | `2144c712046e18bbe4262df0018becb141d8820e4d5b9aff1fe0da28c403e881` | 21,041 |
 | `hand/models/baseline/dan_decoder.py` | `576b42ff13fc5ea40ace1c7ccd70e7dfe7328c6df1b75dcd77d7a4802a9d7660` | 16,697 |
 | `hand/models/baseline/fcn_encoder.py` | `6010644e1a1549a76793c36f2dfc5e660e0fafd9aed3de01e30ed6ca1450b086` | 7,228 |
 | `hand/models/baseline/spec_heads.py` | `175bd247256898b528e0546681bbac181c982c81f00a1132cad1b1789e1e2b17` | 2,208 |
@@ -141,7 +141,7 @@ sha256sum -c /tmp/hand.sha256
 | File | SHA-256 | Bytes |
 |---|---|---:|
 | `tests/test_charset_tokens.py` | `a4ea9f6bf9319a2bf4f05a968319f65d021ef335d5afc557ab192a12d9eaef60` | 6,655 |
-| `tests/test_fast_decode_paths.py` | `8299b819237a4844f835ef0f615607707e3dea2e7153ea89bb3fdc7a76c6cbc4` | 7,974 |
+| `tests/test_fast_decode_paths.py` | `b9b206c08ac6ff09267682df9d6ae0546a833907c49e254a8834ed7c10cd08a6` | 9,168 |
 | `tests/test_layout_metrics.py` | `c580f1461543c7fa0f9fea6fdc9952cc211540c44010296e5c81be16a827b20a` | 6,702 |
 | `tests/test_layout_metrics_vs_dan.py` | `9ce1d3c6259c7c3a29fd0324c9c816a3de0bda1b8b24c27b3e045bb32b42e96d` | 3,626 |
 | `tests/test_sync_free_equivalence.py` | `76e638377ca90237c2be849d7e65003dcc75ebe1fd770bd086ef7cbd4fd6b76b` | 8,424 |
@@ -174,6 +174,7 @@ sha256sum -c /tmp/hand.sha256
 | `tools/evaluate_hand.py` | `7d599f859d3fe7cd5e7d0e170c0f8968c1f14617a916867ea5e1fcfa389a4e75` | 18,980 |
 | `tools/gallery_animations.py` | `a368a660587324940817d68745a258818e6fb85e4d9aedb6756d2431c7671e66` | 12,269 |
 | `tools/graph_decode.py` | `1850cfd43c5441f27a86e006d9ed730e5e26031edf15baa94ec9b1c66955f8ba` | 14,201 |
+| `tools/kv_memory_bench.py` | `d4ebbc4ba96697d5ef493d4f53c87b2f76f39c27c300f11174edd23e0b47ce06` | 6,397 |
 | `tools/make_tables.py` | `f904338b83e132a2215c043293d353359951d77adee5f8afb2f8ca5104ee6ad3` | 21,891 |
 | `tools/multipage_eval.py` | `79907aecbf500b0e1ef0ef14799f02f557b3b862a6613b1d58fa8a06ab52e58e` | 25,075 |
 | `tools/multipage_summary.py` | `79f6cfb01a0a26d0c8d19251e25cffce3256665bc08981987b0175190a85ceda` | 11,876 |
@@ -252,6 +253,7 @@ sha256sum -c /tmp/hand.sha256
 | `experiments/benchmark_suite/profiling/efficiency_hand_vs_dan.json` | `b789cc3e1ce6dc8a6d81376ba2433f8a4444bd14a93e0f26fafb2a45b2ef81ea` | 66,452 |
 | `experiments/benchmark_suite/profiling/efficiency_hand_vs_dan_uncontended.json` | `6f80d7dccbba34ef1d585f3f11576ce29a47ccc86b0e7ab2591b775dbe4d6842` | 66,534 |
 | `experiments/benchmark_suite/profiling/exact_decoding_equivalence.json` | `9d43ec1c73fa2e6c22d5f6732ee72a77d45ac8993b61bf88f1fac3ae9175f0a9` | 895 |
+| `experiments/benchmark_suite/profiling/kv_memory_bench.json` | `2a73e4bf08e9ca992315925e005c822f1fbad82ef571fddb462e6dcbef987fb3` | 54,679 |
 | `experiments/benchmark_suite/profiling/seed_variance_test.json` | `a85d08c297052c80058c2fca03ed58e07e648367623e234ec04fe79bc307b2b1` | 34,953 |
 | `experiments/benchmark_suite/profiling/seed_variance_valid.json` | `850b8407cf43347f67892098be1ee14de4d8799e172d9c59435d64daf53b46ec` | 25,979 |
 | `experiments/benchmark_suite/profiling/spec_decode_test.json` | `ba5b8c876075d8480f1d797dd18a5ff15e40346bdf71ec02e9c84eaba27c4cda` | 338,510 |
