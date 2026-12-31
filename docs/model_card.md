@@ -1,6 +1,7 @@
 # Model card
 
-For the FasterHAND page-level recognition model and the five V1 scale checkpoints. Measurement
+For the Faster-HAND READ 2016 models (single page, compact, double page, triple page, and the
+mixed-page model that reads one to three pages) and the five V1 scale checkpoints. Measurement
 provenance for every number here is in
 [`REPRODUCIBILITY_ARTIFACTS.md`](REPRODUCIBILITY_ARTIFACTS.md); the negative results are in
 [`ablations.md`](ablations.md).
@@ -9,11 +10,14 @@ provenance for every number here is in
 
 ## Availability
 
-The four READ 2016 models are released as assets of the GitHub release
-[v1.1.0](https://github.com/MHHamdan/Faster-HAND/releases/tag/v1.1.0), not in
-the git history, and as the Hugging Face models `MHamdan/hand-read2016-page`,
-`MHamdan/hand-read2016-page-compact`, `MHamdan/hand-read2016-double-page` and
-`MHamdan/hand-read2016-triple-page`, which `HANDRecognizer.from_pretrained` loads by name.
+The READ 2016 models are released as assets of the GitHub releases
+[v1.1.0](https://github.com/MHHamdan/Faster-HAND/releases/tag/v1.1.0) (four fixed-scale models)
+and [v1.2.0](https://github.com/MHHamdan/Faster-HAND/releases/tag/v1.2.0) (the mixed-page model,
+three seeds), not in the git history, and as the Hugging Face models `MHamdan/hand-read2016-page`,
+`MHamdan/hand-read2016-page-compact`, `MHamdan/hand-read2016-double-page`,
+`MHamdan/hand-read2016-triple-page` and `MHamdan/hand-read2016-mixed-page` (seed 1 on `main`;
+branches `seed-0`, `seed-1`, `seed-2`), which `HANDRecognizer.from_pretrained` loads by name
+(`revision=` selects a branch).
 `release/hand_release/hub.py` downloads the GitHub packages and refuses any file whose
 SHA-256 differs from the pinned value. Each package carries its own README with the reported
 result, its scope and the attribution.
@@ -24,11 +28,17 @@ result, its scope and the attribution.
 | `hand-read2016-page-compact` | single pages | CER 4.00 %, WER 15.74 % (500,000 samples) | 27.5 MB, with draft heads | `c53984243256c9e90aee7aea887fd8706034a39cf31ddc81631251f58d6d7791` |
 | `hand-read2016-double-page` | double pages | double-page test CER 3.60 %, WER 13.27 % | 27.5 MB, with draft heads | `42928757e0d561343db7a7ef7452886ef002310770ea8ffa7164361728fbe9ea` |
 | `hand-read2016-triple-page` | triple pages | triple-page test CER 3.48 %, WER 13.41 % | 26.1 MB | `1c09c18ecd3aac0a99011dee05b593832b9e4a1ec818efc2779e3c742262d58d` |
+| `hand-read2016-mixed-page-s0` | 1–3 pages | test CER 3.55 / 3.58 / 3.79 % (1/2/3 pages); page count 90/90 | 26.1 MB | `274fdde88197cd96c8b0ae0c99832f24e93a33f00a6eb35f149b05ac60e9dbcc` |
+| `hand-read2016-mixed-page-s1` | 1–3 pages | test CER 3.23 / 3.62 / 3.59 %; page count 90/90 (lowest validation CER) | 26.1 MB | `e8b78f461ae01ee564a2dc05c27164fa78763d6684f52d2871f98a0c56822714` |
+| `hand-read2016-mixed-page-s2` | 1–3 pages | test CER 3.54 / 3.70 / 3.62 %; page count 90/90 | 26.1 MB | `25dfda6ad8500752f53ffbf8a302fb8261e4e7619752490973b7dd625fa347f3` |
 
-Before release, every model was decoded on its stored example image and reproduced the recorded
-prediction token for token; with the draft heads, speculative decoding reproduced greedy
-decoding. Each model reads the number of pages it was trained on and over-generates on shorter
-inputs. The IAM and KHATT models are not released, because they were trained on corpora licensed
+Before release, every model was decoded on its stored example image(s) and reproduced the
+recorded prediction token for token (the mixed-page models on two test images per scale, from the
+Hugging Face download); with the draft heads, speculative decoding reproduced greedy decoding.
+Each fixed-scale model reads the number of pages it was trained on and over-generates on shorter
+inputs. The mixed-page model reads one, two or three pages; on four-page images it reads three
+and stops. It was trained with [HAND-Hierarchical](https://github.com/MHHamdan/HAND-Hierarchical)
+from `hand-read2016-page`; its package README gives the recipe and per-seed results. The IAM and KHATT models are not released, because they were trained on corpora licensed
 for registered research use.
 
 `release/` carries the licence notices, the inference contract, the model configuration and
@@ -117,6 +127,9 @@ incorrect transcription carries cost.
 
 ## Limitations
 
+- **Page count.** The fixed-scale models read only the page count they were trained on; the
+  mixed-page model reads one to three pages and does not extrapolate to four. The double- and
+  triple-page test sets (24 and 16 images) are built from the same 50 test scans.
 - **Scale.** Trained on 350 READ 2016 pages. Generalisation beyond that corpus is
   unmeasured except where a table says otherwise.
 - **Contamination.** `KHATT_line` has **47.0 % test-instance transcription overlap** with

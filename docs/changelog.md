@@ -1,5 +1,25 @@
 # Changelog
 
+## 1.2.0 — variable-page model, compute-once visual cache (2026-12-31)
+
+- **Mixed-page model.** One model that reads one, two or three READ 2016 pages, trained on a
+  mixture of single-, double- and triple-page images (three seeds). Released as
+  `MHamdan/hand-read2016-mixed-page` on Hugging Face (seed 1, the lowest validation CER, on
+  `main`; branches `seed-0`, `seed-1`, `seed-2`) and as checksum-pinned packages on the GitHub
+  release v1.2.0. Every seed reads all 90 test images with the correct page count. Each package
+  reproduced the stored test predictions token for token, also after download from Hugging Face.
+  Training and evaluation code: https://github.com/MHHamdan/HAND-Hierarchical.
+- **Shared visual cache.** With the shared key/value projection, the projected visual keys and
+  values are computed and stored once per document instead of once per layer: visual cache 8×
+  smaller, decoding-phase peak memory 9–20 % lower, output identical
+  (`tools/kv_memory_bench.py`, `experiments/benchmark_suite/profiling/kv_memory_bench.json`).
+- `HANDRecognizer.from_pretrained(..., revision=)` selects a Hugging Face branch or tag.
+- `release/hand_release/hub.py`: per-model release tags; the three mixed-page packages.
+- `release/tools/package_model.py`: deterministic release zips; model cards in
+  `release/model_cards/`.
+- Demo: the mixed-page model is selectable and has its own example.
+- README rewritten: model zoo, quick start, peak memory reported in MiB (mean over images).
+
 ## 1.1.0 — released weights and demo (2026-10-03)
 
 - The four READ 2016 models (single page, compact single page, double-page adapted,

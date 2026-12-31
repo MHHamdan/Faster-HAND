@@ -24,17 +24,17 @@ sed -nE 's/^\| `([^`]+)` \| `([0-9a-f]{64})`.*/\2  \1/p' release/MANIFEST.md > /
 sha256sum -c /tmp/hand.sha256
 ```
 
-**325 files, 15,807,579 bytes.** Generated 2026-12-29. Regenerate with this script after any change to the tree.
+**330 files, 15,829,591 bytes.** Generated 2026-12-30. Regenerate with this script after any change to the tree.
 
 
 ## Root — project metadata, environment, licence
 
 | File | SHA-256 | Bytes |
 |---|---|---:|
-| `.gitignore` | `88798a5ad20ebcf40b719505682fa3077ca889ca6f0469a592891fbd20aa1546` | 4,921 |
-| `CITATION.cff` | `ae36c83af9b8c75c516c6f2d6d7ad8fea9ad79f7ea30287ea4789578462cd448` | 1,718 |
+| `.gitignore` | `f9e3d8bc9dae5b38bdc3b79432cfd509d6037ffb19888364d6ee198571341546` | 5,207 |
+| `CITATION.cff` | `5a4757ed3b7dfadff85351fed0b03730b4d84e725bc78b61b40db3d1384369cd` | 1,747 |
 | `LICENSE` | `04a0056cb7d15f3c3824ac1901f1c678d2e98b02721ab80f2d7dd4e93de20702` | 1,072 |
-| `README.md` | `8b8cd287ab3452b7de05db77bf5a067280cd684d9b5a71888bb1bfa4064471c1` | 19,264 |
+| `README.md` | `48d7f6de663c255f0cdd9b8f9cebb9bfd3c446837014b08d5bb9d2d802c4dea6` | 19,889 |
 | `dataset_audit.json` | `2581dc1b6ce607973071edfc554ba1b359be8e27e9c49619fe2a20d877ecbf7d` | 49,093 |
 | `environment.yml` | `3ad9240a921c022c70d124320a772c8475a15c1772411a72e61cb168186c3017` | 1,328 |
 | `requirements-pinned.txt` | `d774212321e05c61fe3b049056b982424aad60bd2e050725140bd98ce2615262` | 1,370 |
@@ -54,7 +54,7 @@ sha256sum -c /tmp/hand.sha256
 | `docs/assets/hand_decoding_test_11.gif` | `f80805110149f837394fb79c6c6ed0b8272e1479e27968b81d0805918fb2c84e` | 1,147,175 |
 | `docs/assets/qualitative_double_page.png` | `7c572055d477d28aa43a6c8b4ffdc8246f206587376e44a8b89008d9c6595eb3` | 980,598 |
 | `docs/assets/qualitative_triple_page.png` | `1196fe80a23ac94e40a783f0c1bd0479a78c393a3e1ebb7537f48d4aca261e83` | 802,498 |
-| `docs/changelog.md` | `b5d72fae0da28ef93342f75dbb3bc07dc67405c293b19fbf1bafc344d11b15b8` | 2,733 |
+| `docs/changelog.md` | `475296b92d6042aa06ff0696eeeb1f8b7b01ca1d8e48790ed127ab0157f493e4` | 4,237 |
 | `docs/gallery/README.md` | `36f150ba4599152a61380e1ec334cbaa3e6110275238613481ae9e150cfa1833` | 4,664 |
 | `docs/gallery/cross_script_comparison.pdf` | `7c3651e8eb164192704f985469cae210562f4f02ae22b281b7e1a650ecade3e3` | 355,229 |
 | `docs/gallery/iam_representative.pdf` | `7fc214b25a4601d8b6c17522b209b2d7750baeffb75b075a59c6ea6b95169c1e` | 55,250 |
@@ -66,7 +66,7 @@ sha256sum -c /tmp/hand.sha256
 | `docs/gallery/read2016_triple_page_zeroshot_test_test_0.pdf` | `920e54cead7358bb8749818acb765a6033e1d5af57c352a3d343a1c6f078bb87` | 568,740 |
 | `docs/gallery/speculative_decoding.gif` | `df27651c4f9fd92ba8198e2e562025ff968cbade2c4b4618d9149e0bf1cc0ec7` | 401,474 |
 | `docs/gallery/triple_page_decoding.gif` | `abb7efa4f12ee90f8fd26985335b67cb8b49ce71eafa0b6b11e97f3a88a9716c` | 338,256 |
-| `docs/model_card.md` | `cf1b8723703b27f90b9fca64a18731e1ca4a743fb8834991ce478ac86b661dbe` | 9,586 |
+| `docs/model_card.md` | `59461c6970749227a4a082943e02a7f7bfdedf9f97cdcf5a344af2aecd460e44` | 11,144 |
 | `docs/reproducibility.md` | `bcbb6c938f8c3b2be118d9f9fdc5e5c1927fdac155430651b68ba9265859045e` | 41,907 |
 
 ## Library — hand/
@@ -144,6 +144,7 @@ sha256sum -c /tmp/hand.sha256
 | `tests/test_fast_decode_paths.py` | `b9b206c08ac6ff09267682df9d6ae0546a833907c49e254a8834ed7c10cd08a6` | 9,168 |
 | `tests/test_layout_metrics.py` | `c580f1461543c7fa0f9fea6fdc9952cc211540c44010296e5c81be16a827b20a` | 6,702 |
 | `tests/test_layout_metrics_vs_dan.py` | `9ce1d3c6259c7c3a29fd0324c9c816a3de0bda1b8b24c27b3e045bb32b42e96d` | 3,626 |
+| `tests/test_release_hub.py` | `a6a2bde23e9d738cf20744dbcc9afd426a4181cd354134a3d9ae238c651cc88d` | 1,995 |
 | `tests/test_sync_free_equivalence.py` | `76e638377ca90237c2be849d7e65003dcc75ebe1fd770bd086ef7cbd4fd6b76b` | 8,424 |
 
 ## Demo — demo/
@@ -152,7 +153,7 @@ sha256sum -c /tmp/hand.sha256
 |---|---|---:|
 | `demo/FasterHAND_demo.ipynb` | `cd097746924a7ffb5957a0f52194415a18dd4d7ef247e721bd3431ca8bca53d6` | 3,945 |
 | `demo/README.md` | `1e6afe2e1301870ed0da956173f64ea218a32e93098dc1b20b8d25afea7868ad` | 2,969 |
-| `demo/app.py` | `92ec3f0358a3b7a99bb22aadb0de8d20e727cd0dbf866cbea305549dd20ff3eb` | 7,697 |
+| `demo/app.py` | `f197c14b67173b211c95905eacf5fcacfacb5fd0b8d561a745eee7a3ed3ae200` | 8,084 |
 | `demo/examples/read2016_double_page_test_23.jpg` | `33ab30c36ed22c511ebc58e72e4146b674a75e5e55b5bb6842b7fa66f41dde09` | 565,887 |
 | `demo/examples/read2016_page_test_11.jpg` | `ac0779fa446a05c3f565a2e7ab8005fc698f2b9ff601496d3e877874c8d6e80f` | 305,999 |
 | `demo/examples/read2016_triple_page_test_5.jpg` | `b5bb0bd30129aae285467d64cac64cad9af7e15c30b2ffcc66edcd28fd500eb1` | 861,161 |
@@ -219,13 +220,17 @@ sha256sum -c /tmp/hand.sha256
 | `release/hand-read2016-page/preprocessor_config.json` | `cb9153533612ae17492474171e160e26e5ef455600d8d85ac959980730150d01` | 764 |
 | `release/hand-read2016-page/spec_heads_m5.json` | `691ccac0c761740c4c74507087957fc0211178ce4778887f6c2b79de6c78ae70` | 355 |
 | `release/hand_release/__init__.py` | `7e4768d9280b68a0768adb95ca7aa52dbff488a2224d7eadfb2815b856f9b447` | 449 |
-| `release/hand_release/hub.py` | `a3f36ecca5f1eb78cc5bcda9077f1bb5418653ac53f36a3e01cb27fc29ff9147` | 5,890 |
-| `release/hand_release/inference.py` | `d324eb618943d525e4c6da80e50ad8a7da2b83ca310a1d05853af0f4bcc0cd17` | 28,377 |
+| `release/hand_release/hub.py` | `494cd02220b746b675750b8074b87c8978af049ae89948cc9dec77339a0cea72` | 7,154 |
+| `release/hand_release/inference.py` | `feb6d9d487c9a19109a27a516fcf1a926d28d8461b1ce7aa0d324ffc1be87ee4` | 28,591 |
 | `release/licenses/LICENSE-CeCILL-C.md` | `405e0890e5997f766bfe0adcfad381077749b6c615d41dc4effb0baf271ada9f` | 21,958 |
 | `release/licenses/LICENSE-MIT.txt` | `c1eff5cff0bd189a8f69dc0e262dcb7cf2b8b1bd639dfa14fe52162d995a707f` | 1,075 |
+| `release/model_cards/hand-read2016-mixed-page-s0.md` | `c9979e6a6dbbcf917a1d3fa969e1a8bde7b08df66142e1a07805e643cce0fef4` | 3,949 |
+| `release/model_cards/hand-read2016-mixed-page-s1.md` | `9bd2ddfe7f6d94afdfbeacf1b04fc689c0543c1026e80c9e2d99ee219c13e633` | 3,949 |
+| `release/model_cards/hand-read2016-mixed-page-s2.md` | `8222929573fe589f7164cc73013e5dbff16e92f062ef86a01749789d8a50af22` | 3,949 |
 | `release/tools/evaluate_release.py` | `d28128c19511ce8b602825d5e3a31265848ccd6cc0c110350f1f1369eb87c924` | 10,745 |
 | `release/tools/export_release_checkpoint.py` | `ced4d7a010d16ea3b283cf64939147d4ac2df8131a3fe5640a06bbb413e802c1` | 11,300 |
 | `release/tools/generate_manifest.py` | `bf8ec001f4a1db92b2ead061f9f3dc70aaa90ab7dcd11e05d6b73140ec3c5f56` | 5,223 |
+| `release/tools/package_model.py` | `588f3080e8a2ddc8db61dca0515b1cef8e7504fbde6bb52524f5a81516ea1d7a` | 2,303 |
 
 ## Reproducibility artefacts — run records, profiling, split manifests
 
