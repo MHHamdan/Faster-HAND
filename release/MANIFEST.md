@@ -24,7 +24,7 @@ sed -nE 's/^\| `([^`]+)` \| `([0-9a-f]{64})`.*/\2  \1/p' release/MANIFEST.md > /
 sha256sum -c /tmp/hand.sha256
 ```
 
-**330 files, 15,829,591 bytes.** Generated 2026-12-30. Regenerate with this script after any change to the tree.
+**330 files, 15,829,595 bytes.** Generated 2026-12-30. Regenerate with this script after any change to the tree.
 
 
 ## Root — project metadata, environment, licence
@@ -37,8 +37,8 @@ sha256sum -c /tmp/hand.sha256
 | `README.md` | `48d7f6de663c255f0cdd9b8f9cebb9bfd3c446837014b08d5bb9d2d802c4dea6` | 19,889 |
 | `dataset_audit.json` | `2581dc1b6ce607973071edfc554ba1b359be8e27e9c49619fe2a20d877ecbf7d` | 49,093 |
 | `environment.yml` | `3ad9240a921c022c70d124320a772c8475a15c1772411a72e61cb168186c3017` | 1,328 |
-| `requirements-pinned.txt` | `d774212321e05c61fe3b049056b982424aad60bd2e050725140bd98ce2615262` | 1,370 |
-| `requirements.txt` | `960687ab6e1bcc124b35397005ba7ff734e50e6f5583c5c492c34dbf67bb51b6` | 1,172 |
+| `requirements-pinned.txt` | `2218a61f66029325ffc96d15e219b078aa3e46750302d18a8997703152c0bbbe` | 1,370 |
+| `requirements.txt` | `2a23d6bdac3da4c0f11b87041b3f3a6b9d182afe04249fa87e11de49bc256364` | 1,176 |
 | `setup.py` | `fe7828d800c03fc486dca35893434443a34aa094038c9805950abe21fbd05074` | 1,511 |
 
 ## Documentation
