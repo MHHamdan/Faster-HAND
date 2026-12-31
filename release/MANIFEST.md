@@ -24,7 +24,7 @@ sed -nE 's/^\| `([^`]+)` \| `([0-9a-f]{64})`.*/\2  \1/p' release/MANIFEST.md > /
 sha256sum -c /tmp/hand.sha256
 ```
 
-**330 files, 15,829,595 bytes.** Generated 2026-12-30. Regenerate with this script after any change to the tree.
+**330 files, 15,829,591 bytes.** Generated 2026-12-30. Regenerate with this script after any change to the tree.
 
 
 ## Root — project metadata, environment, licence
@@ -34,7 +34,7 @@ sha256sum -c /tmp/hand.sha256
 | `.gitignore` | `f9e3d8bc9dae5b38bdc3b79432cfd509d6037ffb19888364d6ee198571341546` | 5,207 |
 | `CITATION.cff` | `5a4757ed3b7dfadff85351fed0b03730b4d84e725bc78b61b40db3d1384369cd` | 1,747 |
 | `LICENSE` | `04a0056cb7d15f3c3824ac1901f1c678d2e98b02721ab80f2d7dd4e93de20702` | 1,072 |
-| `README.md` | `48d7f6de663c255f0cdd9b8f9cebb9bfd3c446837014b08d5bb9d2d802c4dea6` | 19,889 |
+| `README.md` | `6d643c2f2f9477cd22ad30dbbfef219fb5db6d292c1e9cff07105b3aa6adff8b` | 19,887 |
 | `dataset_audit.json` | `2581dc1b6ce607973071edfc554ba1b359be8e27e9c49619fe2a20d877ecbf7d` | 49,093 |
 | `environment.yml` | `3ad9240a921c022c70d124320a772c8475a15c1772411a72e61cb168186c3017` | 1,328 |
 | `requirements-pinned.txt` | `2218a61f66029325ffc96d15e219b078aa3e46750302d18a8997703152c0bbbe` | 1,370 |
@@ -151,7 +151,7 @@ sha256sum -c /tmp/hand.sha256
 
 | File | SHA-256 | Bytes |
 |---|---|---:|
-| `demo/FasterHAND_demo.ipynb` | `cd097746924a7ffb5957a0f52194415a18dd4d7ef247e721bd3431ca8bca53d6` | 3,945 |
+| `demo/FasterHAND_demo.ipynb` | `ee9e8b90f3a14d48f5ceae0d20c14781b572dca87afc5fac052c4bc587b32f9b` | 3,943 |
 | `demo/README.md` | `1e6afe2e1301870ed0da956173f64ea218a32e93098dc1b20b8d25afea7868ad` | 2,969 |
 | `demo/app.py` | `f197c14b67173b211c95905eacf5fcacfacb5fd0b8d561a745eee7a3ed3ae200` | 8,084 |
 | `demo/examples/read2016_double_page_test_23.jpg` | `33ab30c36ed22c511ebc58e72e4146b674a75e5e55b5bb6842b7fa66f41dde09` | 565,887 |

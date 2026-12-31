@@ -3,7 +3,7 @@
 **Fast and memory-efficient recognition of text and layout in variable-page handwritten documents**
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MHHamdan/Faster-HAND/blob/main/demo/FasterHAND_demo.ipynb)
-[![Models on Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20models-Hugging%20Face-yellow)](https://huggingface.co/collections/MHamdan/hand-decoding-6ac083dab73470ecf7f95551)
+[![Models on Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20models-Hugging%20Face-yellow)](https://huggingface.co/collections/MHamdan/faster-hand-6ac083dab73470ecf7f95551)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Weights: CC BY 4.0](https://img.shields.io/badge/weights-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
