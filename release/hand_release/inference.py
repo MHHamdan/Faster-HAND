@@ -234,7 +234,7 @@ class HANDRecognizer:
     # ---------------------------------------------------------------- construction
     @classmethod
     def from_pretrained(cls, path, device=None, speculative=False, m=5, kv_cache=False,
-                        heads_path=None, dtype=torch.float32):
+                        heads_path=None, dtype=torch.float32, revision=None):
         """`path` is one of three things, tried in this order:
 
           * a local directory holding config.json, charset.json and the weights;
@@ -247,10 +247,13 @@ class HANDRecognizer:
         raised FileNotFoundError on a string that was never a path.
 
         Weights are loaded with strict=True in every case: a silent shape mismatch is how you
-        get a model that reads at 86 % CER and looks fine."""
+        get a model that reads at 86 % CER and looks fine.
+
+        `revision` selects a branch, tag or commit of a Hugging Face repository (for example
+        "seed-0" of MHamdan/hand-read2016-mixed-page); it is ignored for local paths."""
         device = torch.device(device or ("cuda" if torch.cuda.is_available() else "cpu"))
         if not os.path.exists(path) and _looks_like_repo_id(path):
-            path = _resolve_from_hub(path)
+            path = _resolve_from_hub(path, revision=revision)
         if os.path.isdir(path):
             config = json.load(open(os.path.join(path, "config.json"), encoding="utf-8"))
             charset = json.load(open(os.path.join(path, "charset.json"),

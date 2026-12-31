@@ -27,8 +27,11 @@ import urllib.request
 import zipfile
 
 REPO = "MHHamdan/Faster-HAND"
-TAG = "v1.1.0"
-RELEASE = "https://github.com/%s/releases/download/%s/" % (REPO, TAG)
+TAG = "v1.1.0"          # default release; a model may name its own "tag"
+
+
+def _release(name):
+    return "https://github.com/%s/releases/download/%s/" % (REPO, MODELS[name].get("tag", TAG))
 
 MODELS = {
     "hand-read2016-page": {
@@ -50,6 +53,23 @@ MODELS = {
         "sha256": "1c09c18ecd3aac0a99011dee05b593832b9e4a1ec818efc2779e3c742262d58d",
         "pages": 3, "heads": False,
         "about": "triple-page adapted model (READ 2016 triple-page test CER 3.48 %)",
+    },
+    # One model for one, two or three pages (three training seeds). "pages" is the largest
+    # page count it reads; "variable_pages" marks that it reads every count up to it.
+    "hand-read2016-mixed-page-s0": {
+        "sha256": "274fdde88197cd96c8b0ae0c99832f24e93a33f00a6eb35f149b05ac60e9dbcc",
+        "pages": 3, "variable_pages": True, "heads": False, "tag": "v1.2.0",
+        "about": "mixed-page model, seed 0: reads 1-3 pages (test CER 3.55 / 3.58 / 3.79 %)",
+    },
+    "hand-read2016-mixed-page-s1": {
+        "sha256": "e8b78f461ae01ee564a2dc05c27164fa78763d6684f52d2871f98a0c56822714",
+        "pages": 3, "variable_pages": True, "heads": False, "tag": "v1.2.0",
+        "about": "mixed-page model, seed 1 (lowest validation CER): reads 1-3 pages (test CER 3.23 / 3.62 / 3.59 %)",
+    },
+    "hand-read2016-mixed-page-s2": {
+        "sha256": "25dfda6ad8500752f53ffbf8a302fb8261e4e7619752490973b7dd625fa347f3",
+        "pages": 3, "variable_pages": True, "heads": False, "tag": "v1.2.0",
+        "about": "mixed-page model, seed 2: reads 1-3 pages (test CER 3.54 / 3.70 / 3.62 %)",
     },
 }
 
@@ -78,7 +98,7 @@ def _token():
 
 def _fetch(name, out_path):
     """Public download first; if GitHub answers 404 (private repository), use the API with a token."""
-    url = RELEASE + name + ".zip"
+    url = _release(name) + name + ".zip"
     try:
         with urllib.request.urlopen(url) as r, open(out_path, "wb") as f:
             shutil.copyfileobj(r, f)
@@ -91,11 +111,12 @@ def _fetch(name, out_path):
         raise RuntimeError("%s is not publicly downloadable. If the repository is private, set "
                            "GITHUB_TOKEN or log in with `gh auth login` and retry." % url)
     hdr = {"Authorization": "Bearer " + tok, "Accept": "application/vnd.github+json"}
-    api = "https://api.github.com/repos/%s/releases/tags/%s" % (REPO, TAG)
+    tag = MODELS[name].get("tag", TAG)
+    api = "https://api.github.com/repos/%s/releases/tags/%s" % (REPO, tag)
     with urllib.request.urlopen(urllib.request.Request(api, headers=hdr)) as r:
         assets = {a["name"]: a["url"] for a in json.load(r)["assets"]}
     if name + ".zip" not in assets:
-        raise RuntimeError("release %s has no asset %s.zip" % (TAG, name))
+        raise RuntimeError("release %s has no asset %s.zip" % (tag, name))
     req = urllib.request.Request(assets[name + ".zip"],
                                  headers=dict(hdr, Accept="application/octet-stream"))
     with urllib.request.urlopen(req) as r, open(out_path, "wb") as f:
@@ -113,7 +134,7 @@ def download(name, dest=DEFAULT_DEST, force=False):
     fd, tmp = tempfile.mkstemp(suffix=".zip", dir=dest)
     os.close(fd)
     try:
-        print("downloading %s%s.zip" % (RELEASE, name), file=sys.stderr)
+        print("downloading %s%s.zip" % (_release(name), name), file=sys.stderr)
         _fetch(name, tmp)
         got = _sha256(tmp)
         if got != MODELS[name]["sha256"]:

@@ -38,6 +38,7 @@ LABELS = {
     "hand-read2016-page-compact": "Single page, compact (shared K/V)",
     "hand-read2016-double-page": "Double page (adapted)",
     "hand-read2016-triple-page": "Triple page (adapted)",
+    "hand-read2016-mixed-page-s1": "One to three pages (mixed-page model)",
 }
 CHOICES = [(v, k) for k, v in LABELS.items()]
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
@@ -86,7 +87,9 @@ def transcribe(image, name, dpi, speculative, weights_dir):
     stats = ("**%d symbols** in %.2f s on %s · decoding: %s%s"
              % (result.n_tokens, result.latency_s, DEVICE.upper(), result.decode_path,
                 " · output truncated at the length limit" if result.truncated else ""))
-    if result.n_tokens and result.raw.count("ⓟ") != pages:
+    if result.n_tokens and MODELS[name].get("variable_pages"):
+        stats += "<br>%d page(s) read; this model reads one to three pages." % result.raw.count("ⓟ")
+    elif result.n_tokens and result.raw.count("ⓟ") != pages:
         stats += ("<br>The output contains %d page element(s); this model was trained on %d-page "
                   "inputs. Choose the model that matches the number of pages in the image."
                   % (result.raw.count("ⓟ"), pages))
@@ -111,7 +114,7 @@ def build(weights_dir):
                                      "The image is resampled to 150 dpi.")
                 speculative = gr.Checkbox(value=False, label="Speculative decoding (m = 5)",
                                           info="Same output as greedy decoding, fewer decoder passes. "
-                                               "Not available for the triple-page model.")
+                                               "Not available for the triple-page and mixed-page models.")
                 run = gr.Button("Transcribe", variant="primary")
             with gr.Column(scale=2):
                 stats = gr.Markdown()
@@ -121,7 +124,8 @@ def build(weights_dir):
         gr.Examples(
             examples=[[os.path.join(EXAMPLES, "read2016_page_test_11.jpg"), "hand-read2016-page", 150, False],
                       [os.path.join(EXAMPLES, "read2016_double_page_test_23.jpg"), "hand-read2016-double-page", 150, True],
-                      [os.path.join(EXAMPLES, "read2016_triple_page_test_5.jpg"), "hand-read2016-triple-page", 150, False]],
+                      [os.path.join(EXAMPLES, "read2016_triple_page_test_5.jpg"), "hand-read2016-triple-page", 150, False],
+                      [os.path.join(EXAMPLES, "read2016_double_page_test_23.jpg"), "hand-read2016-mixed-page-s1", 150, False]],
             inputs=[image, name, dpi, speculative],
             label="READ 2016 test images (CC BY 4.0): single, double and triple page")
         wdir = gr.State(weights_dir)
